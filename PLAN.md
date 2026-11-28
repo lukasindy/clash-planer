@@ -2,21 +2,21 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 12
-- **Export vom:** Sa 28.11. 23:06 (vor 1h 46m)
-- **Plan erstellt:** So 29.11. 00:53
+- **Export vom:** Sa 28.11. 23:06 (vor 1h 47m)
+- **Plan erstellt:** So 29.11. 00:54
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Elixiersammler | 17 → 18 | So 29.11. 03:37 | 2h 44m |
+| Bauarbeiter | Elixiersammler | 17 → 18 | So 29.11. 03:37 | 2h 43m |
 | Bauarbeiter | Luftabwehr | 7 → 8 | Mo 30.11. 23:05 | 1T 22h |
 | Bauarbeiter | Squad Barracks | 4 → 5 | Di 01.12. 21:42 | 2T 20h |
 | Labor | Riese | 13 → 14 | Mi 02.12. 19:30 | 3T 18h |
 | Begleiterhaus | Angry Jelly | 12 → 13 | Do 03.12. 22:06 | 4T 21h |
 | Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 01:46 | 8T |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 14:53 | 10T 14h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 14:53 | 10T 13h |
 | Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 18:00 | 10T 17h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
