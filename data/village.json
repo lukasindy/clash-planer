@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1795903611,
+ "timestamp": 1795936551,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 30658
+   "helper_cooldown": 82666
   },
   {
    "data": 93000001,
    "lvl": 4,
-   "helper_cooldown": 30658
+   "helper_cooldown": 82666
   },
   {
    "data": 93000002,
@@ -37,9 +37,9 @@
  ],
  "buildings": [
   {
-   "data": 1000002,
-   "lvl": 17,
-   "timer": 16258
+   "data": 1000020,
+   "lvl": 9,
+   "timer": 723586
   },
   {
    "data": 1000013,
@@ -49,7 +49,8 @@
   {
    "data": 1000071,
    "lvl": 12,
-   "timer": 931173,
+   "timer": 880046,
+   "helper_timer": 1327,
    "helper_recurrent": true
   },
   {
@@ -111,22 +112,22 @@
   {
    "data": 1000106,
    "lvl": 4,
-   "timer": 254128
+   "timer": 221188
   },
   {
    "data": 1000012,
    "lvl": 7,
-   "timer": 172740
+   "timer": 139803
   },
   {
    "data": 1000108,
    "lvl": 1,
-   "timer": 920803
+   "timer": 887863
   },
   {
    "data": 1000108,
    "lvl": 1,
-   "timer": 932007
+   "timer": 899067
   },
   {
    "data": 1000000,
@@ -142,6 +143,11 @@
    "data": 1000002,
    "lvl": 17,
    "cnt": 6
+  },
+  {
+   "data": 1000002,
+   "lvl": 18,
+   "cnt": 1
   },
   {
    "data": 1000003,
@@ -212,11 +218,6 @@
    "data": 1000019,
    "lvl": 17,
    "cnt": 5
-  },
-  {
-   "data": 1000020,
-   "lvl": 9,
-   "cnt": 1
   },
   {
    "data": 1000021,
@@ -608,14 +609,6 @@
    "cnt": 1
   },
   {
-   "data": 8000009,
-   "cnt": 3
-  },
-  {
-   "data": 8000023,
-   "cnt": 8
-  },
-  {
    "data": 8000079,
    "cnt": 1
   },
@@ -692,10 +685,6 @@
    "cnt": 1
   },
   {
-   "data": 8000130,
-   "cnt": 1
-  },
-  {
    "data": 8000131,
    "cnt": 1
   },
@@ -740,7 +729,9 @@
   {
    "data": 4000003,
    "lvl": 13,
-   "timer": 332644
+   "timer": 299251,
+   "helper_timer": 3487,
+   "helper_recurrent": true
   },
   {
    "data": 4000004,
@@ -788,8 +779,7 @@
   },
   {
    "data": 4000017,
-   "lvl": 9,
-   "helper_recurrent": true
+   "lvl": 9
   },
   {
    "data": 4000022,
@@ -1050,7 +1040,7 @@
   {
    "data": 73000011,
    "lvl": 12,
-   "timer": 428378
+   "timer": 395438
   },
   {
    "data": 73000016,
