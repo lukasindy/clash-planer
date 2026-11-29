@@ -1,9 +1,24 @@
 {
-  "assumed": [],
+  "assumed": [
+    {
+      "data_id": 12000001,
+      "end": 1795939219.8396275,
+      "from_lvl": 1,
+      "name": "Sprungfeder",
+      "queue": "builder",
+      "section": "traps",
+      "start": 1795936339.8396275,
+      "uid": 458
+    }
+  ],
   "books_used": null,
   "export_ts": 1795903611.0,
   "last_reminder": 0,
-  "recommended": [],
-  "sent": {},
+  "recommended": [
+    "458:2"
+  ],
+  "sent": {
+    "builder:end:1795919869:3": 1795936339.8396275
+  },
   "stale_warned": false
 }
