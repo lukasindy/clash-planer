@@ -26,6 +26,8 @@ def _step(s, extra=None) -> dict:
         d["assumed"] = True
     if getattr(s, "book", False):
         d["book"] = True
+    if getattr(s, "on_running", False):
+        d["onRunning"] = True
     if getattr(s, "hammer", ""):
         d["hammer"] = s.hammer
     if getattr(s, "pick", ""):

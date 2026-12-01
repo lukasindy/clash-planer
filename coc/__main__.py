@@ -52,6 +52,19 @@ def _settings_issue(cfg) -> int:
         Path("issue_comment.md").write_text(f"❌ Einstellungen nicht lesbar: {e}\n", "utf-8")
         return 1
     upd, lines = {}, []
+    if data.get("books_done"):
+        # Bücher-Tag erledigt: nicht nochmal einplanen, Wünsche leeren, eingeplante Hämmer verbrauchen
+        from .checker import load_state, save_state
+        st = load_state()
+        st["books_used"] = str(data["books_done"])[:10]
+        save_state(st)
+        upd["planner.books.builder_picks"] = []
+        upd["planner.books.lab_picks"] = []
+        upd["planner.books.heroes_picks"] = []
+        for k in ("building", "heroes", "fighting", "spells"):
+            upd[f"hammers.{k}"] = 0
+            upd[f"hammers.{k}_pick"] = ""
+        lines.append(f"- ✓ Bücher-Tag {st['books_used']} erledigt – nächster Bücher-Tag wird geplant")
     clean = lambda xs: [str(x).strip() for x in xs if str(x).strip()][:10]
     if "builder_picks" in data:
         upd["planner.books.builder_picks"] = clean(data["builder_picks"])

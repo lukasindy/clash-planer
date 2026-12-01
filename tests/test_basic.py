@@ -18,6 +18,7 @@ class BasicTest(unittest.TestCase):
     def setUpClass(cls):
         cls.gd = GameData.load()
         cls.cfg = load_config(str(ROOT / "config.toml"))
+        cls.cfg.raw.setdefault("planner", {}).setdefault("books", {})["enabled"] = False   # datumsunabhängig
         raw = json.loads((ROOT / "data/village.example.json").read_text("utf-8"))
         cls.now = time.time()
         raw["timestamp"] = int(cls.now) - 3 * 3600  # Export "vor 3 Stunden"

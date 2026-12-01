@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-11-25.1";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-01.1";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -314,7 +314,7 @@ function renderBooks() {
     // Startzustand aus dem Plan: je Buch/Hammer, was geplant ist (Wunsch = fest, sonst automatisch)
     bookEdit = {
       rows: day.map(s => ({type: s.hammer ? "hammer" : (s.q === "builder" ? (s.hero ? "hb" : "bb") : "lb"), kind: s.hammer || "",
-                           value: s.pick ? s.name : "", planned: s.name, id: s.id, from: s.from, to: s.to, cost: s.cost, res: s.res,
+                           value: s.pick ? s.name : "", planned: s.name, id: s.id, from: s.from, to: s.to, cost: s.cost, res: s.res, onRunning: s.onRunning,
                            spell: (D.choices && (D.choices.spells || []).includes(s.name)) || false})),
       dirty: false, open: false};
     // Hämmer, die eingetragen sind, aber nichts gefunden haben, trotzdem anzeigen
@@ -337,7 +337,7 @@ function renderBooks() {
   const label = r => `<span class="sname-wrap">${itemIco(r)}<span>${r.type === "hammer" ? HAMMER[r.kind] : r.type === "bb" ? "Buch des Bauens" : r.type === "hb" ? "Buch der Helden" : (r.spell ? "Buch der Zauber" : "Buch des Kampfes")}</span></span>`;
   const rowHtml = (r, i) => {
     const list = optsFor(r) || [];
-    const planned = r.planned ? `${esc(r.planned)}${r.from !== undefined ? ` ${r.from} → ${r.to}` : ""}` : "<i>nichts Passendes</i>";
+    const planned = r.planned ? `${esc(r.planned)}${r.from !== undefined ? ` ${r.from} → ${r.to}` : ""}${r.onRunning ? ' <span class="badge">läuft schon</span>' : ""}` : "<i>nichts Passendes</i>";
     const body = E.open
       ? `<select data-i="${i}" class="bksel"><option value="">— automatisch (längstes) —</option>${list.map(n => `<option ${n === r.value ? "selected" : ""}>${esc(n)}</option>`).join("")}${
           lockedFor(r).length ? `<optgroup label="Am ${fmtTime(first, true).split(" ")[1] || ""} noch nicht möglich">${lockedFor(r).map(([n, w]) => `<option disabled>${esc(n)} – ${esc(w)}</option>`).join("")}</optgroup>` : ""}</select>`
@@ -357,9 +357,15 @@ function renderBooks() {
           <p>Einmal denselben GitHub-Token wie im Kurzbefehl einfügen (nur <code>github_pat_…</code>). Bleibt nur auf diesem Gerät.</p>
           <input id="tok" type="password" placeholder="github_pat_…" value="${getToken() ? "••••••••" : ""}" autocomplete="off">
           <a class="btn" id="savetok" style="font-size:15px;padding:9px">Token speichern</a></details>`
-      : `<div class="sub" style="margin-top:8px"><span>Ein Bauarbeiter und das Labor werden so geplant, dass sie rechtzeitig frei sind. Mit ✏️ legst du fest, worauf Bücher und Hämmer kommen – zur Auswahl steht nur, was an dem Tag wirklich geht.</span></div>`}
+      : `${first - now() < 20 * 3600 ? `<a class="btn" id="bkdone" style="font-size:16px">✓ Bücher heute erledigt</a><div class="msg" id="donemsg"></div>` : ""}
+         <div class="sub" style="margin-top:8px"><span>Ein Bauarbeiter und das Labor werden so geplant, dass sie rechtzeitig frei sind. Ist nichts frei, kommt das Buch auf das laufende Upgrade mit der längsten Restzeit. Mit ✏️ legst du fest, worauf Bücher und Hämmer kommen.</span></div>`}
   </div>`;
   $("#bkedit").onclick = () => { E.open = !E.open; if (!E.open) bookEdit = null; renderBooks(); };
+  const bd = $("#bkdone");
+  if (bd) bd.onclick = () => {
+    const day = new Intl.DateTimeFormat("sv-SE", {timeZone: D.tz}).format(new Date(first * 1000));
+    sendSettings({books_done: day}, $("#donemsg"), "✅ Erledigt! In 1–2 Minuten zeigt die Karte den nächsten Bücher-Tag.");
+  };
   if (!E.open) return;
   document.querySelectorAll(".bksel").forEach(el => el.onchange = () => { E.rows[+el.dataset.i].value = el.value; E.dirty = true; });
   document.querySelectorAll("[data-del]").forEach(el => el.onclick = () => { E.rows.splice(+el.dataset.del, 1); renderBooks(); });
@@ -382,12 +388,17 @@ async function saveBooks() {
     lab_picks: E.rows.filter(r => r.type === "lb" && r.value).map(r => r.value),
     heroes_picks: E.rows.filter(r => r.type === "hb" && r.value).map(r => r.value),
     hammers: H}};
+  return sendSettings(payload.coc_settings, $("#msg"), "✅ Gespeichert! In ca. 1–2 Minuten aktualisiert sich der Plan von selbst.");
+}
+
+async function sendSettings(settings, msg, okText) {
+  const payload = {coc_settings: settings};
   const body = "Einstellungen aus der Web-App:\n\n```json\n" + JSON.stringify(payload) + "\n```";
   const title = "Einstellungen: Bücher-Tag & Hämmer", repo = D.repo || "lukasindy/clash-planer";
-  const msg = $("#msg"), tok = getToken();
+  const tok = getToken();
   if (!tok) {
     window.open(`https://github.com/${repo}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, "_blank");
-    msg.textContent = "GitHub geöffnet – dort auf „Create“ tippen.";
+    msg.textContent = "GitHub geöffnet – dort auf „Create“ tippen. (Tipp: Token unter ✏️ Ändern → ⚙️ Verbindung speichern.)";
     return;
   }
   msg.textContent = "Sende …";
@@ -396,10 +407,11 @@ async function saveBooks() {
       headers: {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json", "Content-Type": "application/json"},
       body: JSON.stringify({title, body})});
     if (!r.ok) throw new Error(r.status === 401 ? "Token ungültig" : "Fehler " + r.status);
-    msg.textContent = "✅ Gespeichert! In ca. 1–2 Minuten aktualisiert sich der Plan von selbst.";
+    msg.textContent = okText;
     setTimeout(() => { bookEdit = null; }, 1500);
   } catch (e) { msg.textContent = "❌ " + e.message; }
 }
+
 
 const TOKEN_KEY = "clash-planer-token";
 const getToken = () => { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } };

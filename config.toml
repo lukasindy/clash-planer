@@ -15,10 +15,13 @@ sleep_end = "07:00"
 # Goldpass-Boost in Prozent. Senkt laut Supercell Bauzeit UND Kosten (gilt auch fürs Begleiterhaus).
 # Gilt für Upgrades, die ab dann STARTEN – laufende bleiben unverändert.
 
-# Monatsstaffel (jede Saison neu): [Tag im Monat, Prozent]
-[boosts.monthly]
-steps = [[1, 10], [4, 15], [8, 20]]
-queues = ["builder", "lab", "pets"]
+# Saisonpunkte: Tag 1 der Saison = first_day Punkte, jeden weiteren Tag + per_day.
+# Boost ab Punktzahl: [Punkte, Prozent]. Begleiterhaus folgt dem Forschungs-Boost.
+[boosts.points]
+first_day = 440
+per_day = 110
+builder = [[50, 10], [640, 15], [1060, 20]]
+research = [[25, 10], [580, 15], [1000, 20]]
 
 # Ausnahmen / Events (überschreiben die Staffel), z. B. Hammer Jam:
 # [[boosts.schedule]]

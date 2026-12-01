@@ -59,6 +59,18 @@ class Config:
         """Boost in % für Warteschlange q zum Zeitpunkt ts (Zeitplan schlägt Grundwert)."""
         key = {"builder": "builder_percent", "lab": "lab_percent", "pets": "pet_percent"}.get(q, "")
         pct = float(self.boosts.get(key, 0) or 0)
+        # Saisonpunkte: Tag 1 = first_day, danach + per_day; Boost ab der jeweiligen Punktzahl
+        pts_cfg = self.boosts.get("points") or {}
+        key_q = {"builder": "builder", "lab": "research", "pets": "research"}.get(q)
+        if pts_cfg and key_q in pts_cfg:
+            day = int((ts - season_start(ts)) // 86400) + 1
+            points = int(pts_cfg.get("first_day", 0)) + int(pts_cfg.get("per_day", 0)) * (day - 1)
+            got = 0.0
+            for need, p in sorted(pts_cfg[key_q]):
+                if points >= int(need):
+                    got = float(p)
+            pct = max(pct, got)
+            return max(0.0, min(pct, 90.0)) if not self.boost_schedule else self._apply_schedule(q, ts, pct)
         # Monatsstaffel: z. B. ab Tag 1 → 10 %, ab Tag 4 → 15 %, ab Tag 8 → 20 %
         monthly = self.boosts.get("monthly") or {}
         if monthly.get("steps") and q in monthly.get("queues", ["builder", "lab", "pets"]):
@@ -66,6 +78,9 @@ class Config:
             for start_day, p in sorted(monthly["steps"]):
                 if day >= int(start_day):
                     pct = float(p)
+        return self._apply_schedule(q, ts, pct)
+
+    def _apply_schedule(self, q: str, ts: float, pct: float) -> float:
         for start, end, vals in self.boost_schedule:
             if start <= ts < end and q in vals:
                 pct = float(vals[q])

@@ -162,7 +162,8 @@ def run_check(v: Village, plan: Plan, cfg: Config, now: float, names: dict[int, 
             else:
                 book = ("Buch der Helden" if r.section == "heroes" else "Buch des Bauens") \
                     if r.queue == "builder" else ("Buch der Zauber" if r.section == "spells" else "Buch des Kampfes")
-                blines.append(f"📖 {book}: {r.name} {r.from_lvl} → {r.to_lvl} ({fmt_cost(r)}){wish}")
+                how = "läuft schon – Buch einsetzen" if r.on_running else fmt_cost(r)
+                blines.append(f"📖 {book}: {r.name} {r.from_lvl} → {r.to_lvl} ({how}){wish}")
         saved = sum(plan.book_savings[:len(book_steps)])
         blines += ["", "Bücher: Upgrade starten → sofort Buch einsetzen. Hämmer: direkt am Gebäude/Held/Truppe.",
                    f"Spart zusammen ca. {fmt_dur(saved)}." + (" ⭐ = dein Wunsch" if any(r.pick for r in book_steps) else "")]

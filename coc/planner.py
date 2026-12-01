@@ -47,6 +47,7 @@ class Step:
     assumed: bool = False
     section: str = ""
     book: bool = False            # mit Buch sofort fertig (Bücher-Tag am Monatsanfang)
+    on_running: bool = False      # Buch auf ein schon laufendes Upgrade (Rest sofort fertig)
     hammer: str = ""              # mit Hammer sofort fertig: building/heroes/fighting/spells
     pick: str = ""                # dein Wunsch aus config.toml, der hier erfüllt wurde
     est: bool = False             # Zeit/Kosten geschätzt (fehlen in den Spieldaten)
@@ -126,6 +127,7 @@ class Planner:
         self.busy: set[int] = set()
         self._in_book = False
         self._ends: dict[int, float] = {}
+        self._slot_of: dict[int, int | None] = {}
         self.reserved: dict[int, str] = self._reserve_picks()
         self._next_uid = min(list(self.inst) + [0]) - 1
         self._known_th = 0
@@ -360,6 +362,35 @@ class Planner:
         o["lab"] = sorted(out["fighting"] | out["spells"])
         return o
 
+    def _finish_running(self, plan, idle, q, t, heroes: bool | None) -> bool:
+        """Buch auf das laufende Upgrade mit der längsten Restzeit (heroes: nur Helden / keine Helden)."""
+        best = None
+        for uid in self.busy:
+            inst = self.inst.get(uid)
+            end = self._ends.get(uid)
+            if not inst or inst.queue != q or not end or end <= t or inst.goblin:
+                continue
+            if heroes is not None and (inst.section == "heroes") != heroes:
+                continue
+            if best is None or end > best[1]:
+                best = (inst, end)
+        if not best:
+            return False
+        inst, end = best
+        obj = self.gd.get(inst.data_id)
+        slot = self._slot_of.get(inst.uid)
+        plan.steps.append(Step(q, slot if slot is not None else -1, t, t, inst.uid, inst.data_id,
+                               de_name(obj["name"]), inst.level, inst.level + 1, 0, "",
+                               section=inst.section, book=True, on_running=True))
+        plan.book_savings.append(end - t)
+        inst.level += 1
+        self.busy.discard(inst.uid)
+        self._ends[inst.uid] = None
+        if slot is not None and slot not in idle[q]:
+            idle[q].append(slot)
+        self._add_new_buildings()
+        return True
+
     def _use_books(self, plan, idle, t):
         self._books_done.add(t)
         self._in_book = True
@@ -373,12 +404,18 @@ class Planner:
             slot = self.book_slot if q == "builder" else 0
             if self.books_n.get(q, 0) <= 0:
                 continue
+            n_books = self.books_n[q]
             if slot not in idle[q]:
                 if not idle[q]:
-                    self._no_slot.add(q)      # an dem Tag ist dort nichts frei
-                    continue
+                    # nichts frei → erstes Buch macht das laufende Upgrade mit der längsten Restzeit fertig
+                    if not self._finish_running(plan, idle, q, t, heroes=False):
+                        self._no_slot.add(q)
+                        continue
+                    n_books -= 1
+                    if n_books <= 0 or not idle[q]:
+                        continue
                 slot = min(idle[q])           # anderer freier Bauarbeiter tut's auch
-            for _ in range(self.books_n[q]):
+            for _ in range(n_books):
                 cands = [c for c in self._candidates(q, t, instant=True) if c[2].section != "heroes"]
                 c, pick = self._pick_target(cands, self.book_picks[q] if self._first_book_day else [])
                 if not c:
@@ -409,7 +446,7 @@ class Planner:
                     self._instant(plan, "builder", slot, t, c, pick=pick, book=True)
                     if pick:
                         used.append(pick)
-            else:
+            elif not self._finish_running(plan, idle, "builder", t, heroes=True):
                 self._no_slot.add("builder")
         # Hämmer (nur am ersten Bücher-Tag – danach sind sie verbraucht)
         if self._first_book_day:
@@ -500,6 +537,7 @@ class Planner:
                                      helper_each=inst.helper_each))
             heapq.heappush(events, (inst.end, next(seq), "done", inst.queue, slot, inst.uid))
             self._ends[inst.uid] = inst.end
+            self._slot_of[inst.uid] = slot
             inst.end = None
         for q in QUEUES:
             free = max(cap[q] - used[q], 0)
@@ -523,6 +561,8 @@ class Planner:
                 self._retry_pending = False
             if kind == "book" and t > self.start:
                 self._use_books(plan, idle, t)
+            if kind == "done" and self._ends.get(uid, t) != t:
+                continue   # wurde schon per Buch vorzeitig fertig gemacht
             if kind == "done":
                 self.inst[uid].level += 1
                 self.busy.discard(uid)
@@ -564,6 +604,7 @@ class Planner:
                                        est=bool((self.gd.level(inst.data_id, inst.level + 1) or {}).get("estimated"))))
                 heapq.heappush(events, (end, next(seq), "done", q, slot, inst.uid))
                 self._ends[inst.uid] = end
+                self._slot_of[inst.uid] = slot
 
 
 def make_plan(gd: GameData, village: Village, cfg: Config, now: float) -> Plan:
