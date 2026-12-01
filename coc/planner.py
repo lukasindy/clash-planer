@@ -112,8 +112,11 @@ class Planner:
         bk = pc.get("books", {})
         self.books_on = bool(bk.get("enabled", True))
         self.books_day = int(bk.get("day", 1))
-        self.books_n = {"builder": int(bk.get("builder", 1)), "lab": int(bk.get("lab", 2)),
-                        "heroes": int(bk.get("heroes", 0))}
+        # Labor: Buch des Kampfes (Truppen/Belagerung) und Buch der Zauber getrennt
+        n_lab = int(bk.get("lab", 0) or 0)
+        self.books_n = {"builder": int(bk.get("builder", 1)), "heroes": int(bk.get("heroes", 0)),
+                        "fighting": int(bk.get("fighting", 1 if n_lab or "fighting" not in bk else 0)),
+                        "spells": int(bk.get("spells", max(n_lab - 1, 0) if n_lab else 1))}
         self.book_picks = {"builder": list(bk.get("builder_picks", []) or []),
                            "lab": list(bk.get("lab_picks", []) or []),
                            "heroes": list(bk.get("heroes_picks", []) or [])}
@@ -249,7 +252,8 @@ class Planner:
 
     def _book_deadline(self, q: str, slot: int, start: float) -> float | None:
         """Bis wann dieser Platz fertig sein muss, damit am Bücher-Tag das Buch genutzt werden kann."""
-        if not self.book_times or self.books_n.get(q, 0) <= 0:
+        n = self.books_n.get("fighting", 0) + self.books_n.get("spells", 0) if q == "lab" else self.books_n.get(q, 0)
+        if not self.book_times or n <= 0:
             return None
         if q == "builder" and slot != self.book_slot:
             return None
@@ -362,7 +366,7 @@ class Planner:
         o["lab"] = sorted(out["fighting"] | out["spells"])
         return o
 
-    def _finish_running(self, plan, idle, q, t, heroes: bool | None) -> bool:
+    def _finish_running(self, plan, idle, q, t, heroes: bool | None, match=None) -> bool:
         """Buch auf das laufende Upgrade mit der längsten Restzeit (heroes: nur Helden / keine Helden)."""
         best = None
         for uid in self.busy:
@@ -371,6 +375,8 @@ class Planner:
             if not inst or inst.queue != q or not end or end <= t or inst.goblin:
                 continue
             if heroes is not None and (inst.section == "heroes") != heroes:
+                continue
+            if match is not None and not match(inst):
                 continue
             if best is None or end > best[1]:
                 best = (inst, end)
@@ -400,8 +406,8 @@ class Planner:
                      [("🔨", p) for k, p in self.hammer_picks.items() if p and self.hammers.get(k)]
         used: list[str] = []
         self._no_slot = set()
-        for q in ("builder", "lab"):
-            slot = self.book_slot if q == "builder" else 0
+        for q in ("builder",):
+            slot = self.book_slot
             if self.books_n.get(q, 0) <= 0:
                 continue
             n_books = self.books_n[q]
@@ -421,6 +427,27 @@ class Planner:
                 if not c:
                     break
                 self._instant(plan, q, slot, t, c, pick=pick, book=True)
+                if pick:
+                    used.append(pick)
+        # Labor: Buch des Kampfes (Truppen/Belagerung) und Buch der Zauber
+        kinds = ["fighting", "spells"]
+        running = next((self.inst[u] for u in self.busy if self.inst.get(u) and self.inst[u].queue == "lab"
+                        and not self.inst[u].goblin), None)
+        if running is not None and running.section == "spells":
+            kinds.reverse()                   # läuft ein Zauber → zuerst das Buch der Zauber
+        for kind in kinds:
+            ok = (lambda i: i.section == "spells") if kind == "spells" else (lambda i: i.section != "spells")
+            for _ in range(self.books_n.get(kind, 0)):
+                if 0 not in idle["lab"]:
+                    # Labor forscht gerade → passendes Buch macht die laufende Forschung fertig
+                    if not self._finish_running(plan, idle, "lab", t, heroes=None, match=ok):
+                        self._no_slot.add("lab")
+                    continue
+                cands = [c for c in self._candidates("lab", t, instant=True) if ok(c[2])]
+                c, pick = self._pick_target(cands, self.book_picks["lab"] if self._first_book_day else [])
+                if not c:
+                    break
+                self._instant(plan, "lab", 0, t, c, pick=pick, book=True)
                 if pick:
                     used.append(pick)
         # Buch der Helden: Held-Upgrade starten (braucht einen freien Bauarbeiter) → sofort fertig

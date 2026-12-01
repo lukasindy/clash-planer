@@ -36,6 +36,8 @@ def _step(s, extra=None) -> dict:
         d["est"] = True
     if s.section == "heroes":
         d["hero"] = True
+    if s.section == "spells":
+        d["spell"] = True
     if getattr(s, "helper", False):
         d["helper"] = True
         if getattr(s, "base_end", None):
@@ -229,7 +231,8 @@ def site_data(gd: GameData, v: Village, plan: Plan, cfg: Config, now: float) -> 
             "lab_picks": cfg.planner.get("books", {}).get("lab_picks", []),
             "heroes_picks": cfg.planner.get("books", {}).get("heroes_picks", []),
             "books": {"builder": cfg.planner.get("books", {}).get("builder", 1),
-                      "lab": cfg.planner.get("books", {}).get("lab", 2),
+                      "fighting": cfg.planner.get("books", {}).get("fighting", 1),
+                      "spells": cfg.planner.get("books", {}).get("spells", 1),
                       "heroes": cfg.planner.get("books", {}).get("heroes", 0)},
             "hammers": cfg.raw.get("hammers", {}),
         },

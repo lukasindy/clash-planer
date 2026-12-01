@@ -2,15 +2,15 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 12
-- **Export vom:** Di 01.12. 10:33 (vor 4h 2m)
-- **Plan erstellt:** Di 01.12. 14:35
+- **Export vom:** Di 01.12. 10:33 (vor 4h 5m)
+- **Plan erstellt:** Di 01.12. 14:38
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Squad Barracks | 4 → 5 | Di 01.12. 21:42 | 7h 7m |
+| Bauarbeiter | Squad Barracks | 4 → 5 | Di 01.12. 21:42 | 7h 3m |
 | Bauarbeiter | Luftabwehr | 8 → 9 | Fr 04.12. 01:50 | 2T 11h |
 | Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 01:46 | 5T 11h |
 | Bauarbeiter | Zauberfabrik | 9 → 10 | Mo 07.12. 17:15 | 6T 2h |
@@ -58,27 +58,27 @@
 | 2 | Di 15.12. 07:00 | Ice Golem | 6 → 7 | 6T | 136k Dunkles Elixier | Mo 21.12. 07:00 |
 | 3 | Mo 21.12. 07:00 | Bowler | 7 → 8 | 6T 9h | 164k Dunkles Elixier | So 27.12. 16:36 |
 | 4 | Fr 01.01. 09:00 | Giant Wizard Squad | 1 → 2 📖 mit Buch | 0m | 29,2 Mio Elixier | Fr 01.01. 09:00 |
-| 5 | Fr 01.01. 09:00 | Giant Wizard Squad | 2 → 3 📖 mit Buch | 0m | 29,2 Mio Elixier | Fr 01.01. 09:00 |
+| 5 | Fr 01.01. 09:00 | Blitzzauber | 12 → 13 📖 mit Buch | 0m | 27,9 Mio Elixier | Fr 01.01. 09:00 |
 | 6 | Fr 01.01. 09:00 | Fledermauszauber | 5 → 6 | 6T 12h | 171k Dunkles Elixier | Do 07.01. 21:36 |
 | 7 | Do 07.01. 21:36 | Giftzauber | 8 → 9 | 5T 19h | 140k Dunkles Elixier | Mi 13.01. 16:48 |
 | 8 | Mi 13.01. 16:48 | Erdbebenzauber | 5 → 6 | 6T 19h | 160k Dunkles Elixier | Mi 20.01. 12:00 |
 | 9 | Mi 20.01. 12:00 | Giftzauber | 9 → 10 | 6T 9h | 160k Dunkles Elixier | Di 26.01. 21:36 |
-| 10 | Mo 01.02. 09:00 | Barch Squad | 1 → 2 📖 mit Buch | 0m | 29,2 Mio Elixier | Mo 01.02. 09:00 |
-| 11 | Mo 01.02. 09:00 | Barch Squad | 2 → 3 📖 mit Buch | 0m | 29,2 Mio Elixier | Mo 01.02. 09:00 |
+| 10 | Mo 01.02. 09:00 | Giant Wizard Squad | 2 → 3 📖 mit Buch | 0m | 29,2 Mio Elixier | Mo 01.02. 09:00 |
+| 11 | Mo 01.02. 09:00 | Blitzzauber | 13 → 14 📖 mit Buch | 0m | 27,9 Mio Elixier | Mo 01.02. 09:00 |
 | 12 | Mo 01.02. 09:00 | Bowler | 8 → 9 | 8T 2h | 220k Dunkles Elixier | Di 09.02. 11:24 |
 | 13 | Di 09.02. 11:24 | Fledermauszauber | 6 → 7 | 7T 9h | 196k Dunkles Elixier | Di 16.02. 21:00 |
 | 14 | Di 16.02. 21:00 | Ice Golem | 7 → 8 | 6T 19h | 180k Dunkles Elixier | Di 23.02. 16:12 |
-| 15 | Mo 01.03. 09:00 | Flame Flinger | 5 → 6 📖 mit Buch | 0m | 27,9 Mio Elixier | Mo 01.03. 09:00 |
-| 16 | Mo 01.03. 09:00 | Blitzzauber | 12 → 13 📖 mit Buch | 0m | 27,9 Mio Elixier | Mo 01.03. 09:00 |
+| 15 | Mo 01.03. 09:00 | Barch Squad | 1 → 2 📖 mit Buch | 0m | 29,2 Mio Elixier | Mo 01.03. 09:00 |
+| 16 | Mo 01.03. 09:00 | Totem Spell | 4 → 5 📖 mit Buch | 0m | 27,9 Mio Elixier | Mo 01.03. 09:00 |
 | 17 | Mo 01.03. 09:00 | Giftzauber | 10 → 11 | 9T | 252k Dunkles Elixier | Mi 10.03. 09:00 |
 | 18 | Mi 10.03. 09:00 | Wall Wrecker | 5 → 6 | 8T | ≈14 Mio Elixier | Do 18.03. 09:00 |
 | 19 | Do 18.03. 09:00 | Battle Blimp | 5 → 6 | 8T 9h | ≈14,8 Mio Elixier | Fr 26.03. 18:36 |
-| 20 | Do 01.04. 10:00 | Blitzzauber | 13 → 14 📖 mit Buch | 0m | 27,9 Mio Elixier | Do 01.04. 10:00 |
-| 21 | Do 01.04. 10:00 | Totem Spell | 4 → 5 📖 mit Buch | 0m | 27,9 Mio Elixier | Do 01.04. 10:00 |
+| 20 | Do 01.04. 10:00 | Barch Squad | 2 → 3 📖 mit Buch | 0m | 29,2 Mio Elixier | Do 01.04. 10:00 |
+| 21 | Do 01.04. 10:00 | Heilzauber | 11 → 12 📖 mit Buch | 0m | 26,6 Mio Elixier | Do 01.04. 10:00 |
 | 22 | Do 01.04. 10:00 | Kobold | 10 → 11 | 9T 10h | ≈19,8 Mio Elixier | Sa 10.04. 20:48 |
 | 23 | Sa 10.04. 20:48 | Ice Golem | 8 → 9 | 6T 19h | ≈180k Dunkles Elixier | Sa 17.04. 16:00 |
 | 24 | Sa 17.04. 16:00 | Ice Block Spell | 4 → 5 | 8T 19h | 232k Dunkles Elixier | Mo 26.04. 11:12 |
-| 25 | Sa 01.05. 10:00 | Heilzauber | 11 → 12 📖 mit Buch | 0m | 26,6 Mio Elixier | Sa 01.05. 10:00 |
+| 25 | Sa 01.05. 10:00 | Flame Flinger | 5 → 6 📖 mit Buch | 0m | 27,9 Mio Elixier | Sa 01.05. 10:00 |
 | … | | *noch 54 weitere Schritte* | | | | |
 
 ## 🐾 Begleiterhaus – nächste Schritte
@@ -92,7 +92,7 @@
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
 | Bauarbeiter | 187 | Mi 25.08. 02:12 | 782,5 Mio Elixier, 16,8 Mio Dunkles Elixier, 1,27 Mrd Gold |
-| Labor | 79 | So 23.04. 16:36 | 13 Mio Dunkles Elixier, 846,9 Mio Elixier |
+| Labor | 79 | Di 23.05. 16:36 | 13,1 Mio Dunkles Elixier, 838,5 Mio Elixier |
 | Begleiterhaus | 1 | Mo 14.12. 23:25 | 304k Dunkles Elixier |
 
 ## 🧱 Mauern

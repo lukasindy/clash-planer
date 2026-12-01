@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-12-01.1";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-01.2";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -313,7 +313,7 @@ function renderBooks() {
   if (!bookEdit) {
     // Startzustand aus dem Plan: je Buch/Hammer, was geplant ist (Wunsch = fest, sonst automatisch)
     bookEdit = {
-      rows: day.map(s => ({type: s.hammer ? "hammer" : (s.q === "builder" ? (s.hero ? "hb" : "bb") : "lb"), kind: s.hammer || "",
+      rows: day.map(s => ({type: s.hammer ? "hammer" : (s.q === "builder" ? (s.hero ? "hb" : "bb") : (s.spell ? "ls" : "lf")), kind: s.hammer || "",
                            value: s.pick ? s.name : "", planned: s.name, id: s.id, from: s.from, to: s.to, cost: s.cost, res: s.res, onRunning: s.onRunning,
                            spell: (D.choices && (D.choices.spells || []).includes(s.name)) || false})),
       dirty: false, open: false};
@@ -325,16 +325,16 @@ function renderBooks() {
     });
   }
   const E = bookEdit;
-  const optsFor = r => r.type === "bb" ? opt.builder : r.type === "lb" ? opt.lab : r.type === "hb" ? opt.heroes : opt[r.kind];
+  const optsFor = r => r.type === "bb" ? opt.builder : r.type === "lf" ? opt.fighting : r.type === "ls" ? opt.spells : r.type === "hb" ? opt.heroes : opt[r.kind];
   const L = opt.locked || {};
-  const lockedFor = r => r.type === "bb" ? (L.building || []) : r.type === "lb" ? [...(L.fighting || []), ...(L.spells || [])] : r.type === "hb" ? (L.heroes || []) : (L[r.kind] || []);
+  const lockedFor = r => r.type === "bb" ? (L.building || []) : r.type === "lf" ? (L.fighting || []) : r.type === "ls" ? (L.spells || []) : r.type === "hb" ? (L.heroes || []) : (L[r.kind] || []);
   const itemIco = r => {
     const key = r.type === "hammer" ? "hammer_" + r.kind : r.type === "bb" ? "book_building" : r.type === "hb" ? "book_heroes"
-      : (r.spell ? "book_spells" : "book_fighting");
+      : (r.type === "ls" ? "book_spells" : "book_fighting");
     const f = D.icons && D.icons[key];
     return f ? `<img class="ic" src="icons/${f}" alt="">` : (r.type === "hammer" ? "🔨" : "📖");
   };
-  const label = r => `<span class="sname-wrap">${itemIco(r)}<span>${r.type === "hammer" ? HAMMER[r.kind] : r.type === "bb" ? "Buch des Bauens" : r.type === "hb" ? "Buch der Helden" : (r.spell ? "Buch der Zauber" : "Buch des Kampfes")}</span></span>`;
+  const label = r => `<span class="sname-wrap">${itemIco(r)}<span>${r.type === "hammer" ? HAMMER[r.kind] : r.type === "bb" ? "Buch des Bauens" : r.type === "hb" ? "Buch der Helden" : (r.type === "ls" ? "Buch der Zauber" : "Buch des Kampfes")}</span></span>`;
   const rowHtml = (r, i) => {
     const list = optsFor(r) || [];
     const planned = r.planned ? `${esc(r.planned)}${r.from !== undefined ? ` ${r.from} → ${r.to}` : ""}${r.onRunning ? ' <span class="badge">läuft schon</span>' : ""}` : "<i>nichts Passendes</i>";
@@ -385,7 +385,7 @@ async function saveBooks() {
   });
   const payload = {coc_settings: {
     builder_picks: E.rows.filter(r => r.type === "bb" && r.value).map(r => r.value),
-    lab_picks: E.rows.filter(r => r.type === "lb" && r.value).map(r => r.value),
+    lab_picks: E.rows.filter(r => (r.type === "lf" || r.type === "ls") && r.value).map(r => r.value),
     heroes_picks: E.rows.filter(r => r.type === "hb" && r.value).map(r => r.value),
     hammers: H}};
   return sendSettings(payload.coc_settings, $("#msg"), "✅ Gespeichert! In ca. 1–2 Minuten aktualisiert sich der Plan von selbst.");
