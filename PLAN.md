@@ -2,22 +2,22 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 12
-- **Export vom:** Do 03.12. 07:46 (vor 0m)
-- **Plan erstellt:** Do 03.12. 07:46
+- **Export vom:** Do 03.12. 23:04 (vor 0m)
+- **Plan erstellt:** Do 03.12. 23:04
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Luftabwehr | 8 → 9 | Fr 04.12. 00:50 | 17h 4m |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 00:46 | 3T 16h |
-| Bauarbeiter | Zauberfabrik | 9 → 10 | Mo 07.12. 16:15 | 4T 8h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Kobold | 9 → 10 | Di 08.12. 00:26 | 4T 16h |
-| Begleiterhaus | Angry Jelly | 13 → 14 | Di 08.12. 13:49 | 5T 6h |
-| Bauarbeiter | Squad Barracks | 5 → 6 | Di 08.12. 14:52 | 5T 7h |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 6T 6h |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 6T 9h |
+| Bauarbeiter | Luftabwehr | 8 → 9 | Fr 04.12. 00:50 | 1h 45m |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 00:46 | 3T 1h |
+| Bauarbeiter | Zauberfabrik | 9 → 10 | Mo 07.12. 16:15 | 3T 17h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Kobold | 9 → 10 | Di 08.12. 00:26 | 4T 1h |
+| Begleiterhaus | Angry Jelly | 13 → 14 | Di 08.12. 13:49 | 4T 14h |
+| Bauarbeiter | Squad Barracks | 5 → 6 | Di 08.12. 14:52 | 4T 15h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 5T 14h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 5T 17h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
