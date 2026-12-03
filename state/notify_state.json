@@ -1,24 +1,9 @@
 {
-  "assumed": [
-    {
-      "data_id": 1000106,
-      "end": 1796795949.0506308,
-      "from_lvl": 5,
-      "name": "Squad Barracks",
-      "queue": "builder",
-      "section": "buildings",
-      "start": 1796212749.0506308,
-      "uid": 7
-    }
-  ],
+  "assumed": [],
   "books_used": "2026-12-01",
-  "export_ts": 1796117586.0,
+  "export_ts": 1796280364.0,
   "last_reminder": 0,
-  "recommended": [
-    "7:6"
-  ],
-  "sent": {
-    "builder:end:1796157739:7": 1796212749.0506308
-  },
+  "recommended": [],
+  "sent": {},
   "stale_warned": false
 }
