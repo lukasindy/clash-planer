@@ -2,53 +2,53 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 12
-- **Export vom:** Do 03.12. 23:04 (vor 7h 8m)
-- **Plan erstellt:** Fr 04.12. 06:13
+- **Export vom:** Fr 04.12. 07:18 (vor 0m)
+- **Plan erstellt:** Fr 04.12. 07:18
 
-> ⚠️ **Bauarbeiter: 1 frei!** Jetzt etwas starten.
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 00:46 | 2T 18h |
-| Bauarbeiter | Zauberfabrik | 9 → 10 | Mo 07.12. 16:15 | 3T 10h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Kobold | 9 → 10 | Di 08.12. 00:26 | 3T 18h |
-| Begleiterhaus | Angry Jelly | 13 → 14 | Di 08.12. 13:49 | 4T 7h |
-| Bauarbeiter | Squad Barracks | 5 → 6 | Di 08.12. 14:52 | 4T 8h |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 5T 7h |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 5T 10h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Heldenhalle | 12 → 13 | Mo 07.12. 00:46 | 2T 17h |
+| Bauarbeiter | Luftabwehr | 9 → 10 | Mo 07.12. 01:14 | 2T 17h |
+| Bauarbeiter | Zauberfabrik | 9 → 10 | Mo 07.12. 16:15 | 3T 8h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Kobold | 9 → 10 | Di 08.12. 00:26 | 3T 17h |
+| Begleiterhaus | Angry Jelly | 13 → 14 | Di 08.12. 13:49 | 4T 6h |
+| Bauarbeiter | Squad Barracks | 5 → 6 | Di 08.12. 14:52 | 4T 7h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 5T 6h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 5T 9h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | Fr 04.12. 07:00 | Spiky Tower *(B6)* | 1 → 2 | 13T 4h | 434k Dunkles Elixier | Do 17.12. 11:12 |
-| 2 | Mo 07.12. 07:00 | Spiky Tower *(B2)* | 1 → 2 | 13T 4h | 434k Dunkles Elixier | So 20.12. 11:12 |
+| 1 | Mo 07.12. 07:00 | Spiky Tower *(B2)* | 1 → 2 | 13T 4h | 434k Dunkles Elixier | So 20.12. 11:12 |
+| 2 | Mo 07.12. 07:00 | Spiky Tower *(B4)* | 1 → 2 | 13T 4h | 434k Dunkles Elixier | So 20.12. 11:12 |
 | 3 | Mo 07.12. 16:15 | Luftabwehr *(B1)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Fr 18.12. 21:03 |
 | 4 | Di 08.12. 14:52 | Squad Barracks *(B3)* | 6 → 7 | 6T 9h | 10 Mio Elixier | Di 15.12. 00:28 |
-| 5 | Mi 09.12. 13:53 | Luftabwehr *(B4)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | So 20.12. 18:41 |
-| 6 | Mi 09.12. 17:00 | Multi-Archer Tower *(B5)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mo 21.12. 07:24 |
+| 5 | Mi 09.12. 13:53 | Luftabwehr *(B5)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | So 20.12. 18:41 |
+| 6 | Mi 09.12. 17:00 | Multi-Archer Tower *(B6)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mo 21.12. 07:24 |
 | 7 | Di 15.12. 07:00 | Squad Barracks *(B3)* | 7 → 8 | 7T 14h | 12 Mio Elixier | Di 22.12. 21:24 |
-| 8 | Do 17.12. 11:12 | Luftabwehr *(B6)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Mo 28.12. 16:00 |
-| 9 | Fr 18.12. 21:03 | Multi-Archer Tower *(B1)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mi 30.12. 11:27 |
-| 10 | So 20.12. 11:12 | Luftabwehr *(B2)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Do 31.12. 16:00 |
-| 11 | So 20.12. 18:41 | Multi-Archer Tower *(B4)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Fr 01.01. 09:05 |
-| 12 | Mo 21.12. 07:24 | Multi-Gear Tower *(B5)* | 3 → 4 | 11T 14h | 24 Mio Gold | Fr 01.01. 21:48 |
+| 8 | Fr 18.12. 21:03 | Multi-Archer Tower *(B1)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mi 30.12. 11:27 |
+| 9 | So 20.12. 11:12 | Luftabwehr *(B2)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Do 31.12. 16:00 |
+| 10 | So 20.12. 11:12 | Luftabwehr *(B4)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Do 31.12. 16:00 |
+| 11 | So 20.12. 18:41 | Multi-Archer Tower *(B5)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Fr 01.01. 09:05 |
+| 12 | Mo 21.12. 07:24 | Longshot *(B6)* | 1 → 2 | 7T 4h | 17,6 Mio Elixier | Mo 28.12. 12:12 |
 | 13 | Di 22.12. 21:24 | Squad Barracks *(B3)* | 8 → 9 | 8T | 12,8 Mio Elixier | Mi 30.12. 21:24 |
-| 14 | Mo 28.12. 16:00 | Luftabwehr *(B6)* | 9 → 10 | 2T 14h | 3 Mio Gold | Do 31.12. 06:24 |
+| 14 | Mo 28.12. 12:12 | Luftabwehr *(B6)* | 10 → 11 | 2T 19h | 3,2 Mio Gold | Do 31.12. 07:24 |
 | 15 | Mi 30.12. 11:27 | Ricochet Cannon *(B1)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | So 10.01. 16:15 |
 | 16 | Mi 30.12. 21:24 | Squad Barracks *(B3)* | 9 → 10 | 8T 19h | 16 Mio Elixier | Fr 08.01. 16:36 |
-| 17 | Do 31.12. 07:00 | Sprungfeder *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Do 31.12. 08:36 |
-| 18 | Do 31.12. 08:36 | Sprungfeder *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Do 31.12. 11:00 |
-| 19 | Do 31.12. 11:00 | Sprungfeder *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Do 31.12. 14:12 |
-| 20 | Do 31.12. 14:12 | Sprungfeder *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Do 31.12. 19:00 |
+| 17 | Do 31.12. 07:24 | Sprungfeder *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Do 31.12. 09:00 |
+| 18 | Do 31.12. 09:00 | Sprungfeder *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Do 31.12. 11:24 |
+| 19 | Do 31.12. 11:24 | Sprungfeder *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Do 31.12. 14:36 |
+| 20 | Do 31.12. 14:36 | Sprungfeder *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Do 31.12. 19:24 |
 | 21 | Do 31.12. 16:00 | Ricochet Cannon *(B2)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | Mo 11.01. 20:48 |
-| 22 | Do 31.12. 19:00 | Sprungfeder *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Fr 01.01. 01:24 |
-| 23 | Fr 01.01. 09:00 | Ricochet Cannon *(B6)* | 4 → 5 📖 mit Buch | 0m | 25,2 Mio Gold | Fr 01.01. 09:00 |
-| 24 | Fr 01.01. 09:00 | Dragon Duke *(B6)* | 25 → 26 📖 mit Buch | 0m | 454k Dunkles Elixier | Fr 01.01. 09:00 |
-| 25 | Fr 01.01. 09:00 | Longshot *(B6)* | 1 → 2 | 8T 2h | 19,8 Mio Elixier | Sa 09.01. 11:24 |
-| … | | *noch 161 weitere Schritte* | | | | |
+| 22 | Do 31.12. 16:00 | Ricochet Cannon *(B4)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | Mo 11.01. 20:48 |
+| 23 | Do 31.12. 19:24 | Sprungfeder *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Fr 01.01. 01:48 |
+| 24 | Fr 01.01. 09:00 | Multi-Gear Tower *(B6)* | 3 → 4 📖 mit Buch | 0m | 27 Mio Gold | Fr 01.01. 09:00 |
+| 25 | Fr 01.01. 09:00 | Dragon Duke *(B6)* | 25 → 26 📖 mit Buch | 0m | 454k Dunkles Elixier | Fr 01.01. 09:00 |
+| … | | *noch 160 weitere Schritte* | | | | |
 
 ## 🧪 Labor – nächste Schritte
 
@@ -91,7 +91,7 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 186 | Mi 18.08. 16:36 | 16,8 Mio Dunkles Elixier, 1,26 Mrd Gold, 771,9 Mio Elixier |
+| Bauarbeiter | 185 | Mi 25.08. 02:12 | 16,8 Mio Dunkles Elixier, 1,26 Mrd Gold, 777,3 Mio Elixier |
 | Labor | 81 | Di 13.06. 02:48 | 13,1 Mio Dunkles Elixier, 899 Mio Elixier |
 | Begleiterhaus | 1 | Mo 14.12. 23:25 | 304k Dunkles Elixier |
 
