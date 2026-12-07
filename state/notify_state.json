@@ -1,9 +1,36 @@
 {
-  "assumed": [],
+  "assumed": [
+    {
+      "data_id": 1000107,
+      "end": 1797747490.32133,
+      "from_lvl": 1,
+      "name": "Spiky Tower",
+      "queue": "builder",
+      "section": "buildings",
+      "start": 1796609170.32133,
+      "uid": 448
+    },
+    {
+      "data_id": 1000107,
+      "end": 1797747490.32133,
+      "from_lvl": 1,
+      "name": "Spiky Tower",
+      "queue": "builder",
+      "section": "buildings",
+      "start": 1796609170.32133,
+      "uid": 449
+    }
+  ],
   "books_used": "2026-12-01",
   "export_ts": 1796507170.0,
   "last_reminder": 0,
-  "recommended": [],
-  "sent": {},
+  "recommended": [
+    "448:2",
+    "449:2"
+  ],
+  "sent": {
+    "builder:end:1796600758:5": 1796609170.32133,
+    "builder:end:1796602479:8": 1796609170.32133
+  },
   "stale_warned": false
 }
