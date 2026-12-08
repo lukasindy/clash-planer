@@ -2,22 +2,22 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Di 08.12. 07:43 (vor 0m)
-- **Plan erstellt:** Di 08.12. 07:43
+- **Export vom:** Di 08.12. 19:13 (vor 0m)
+- **Plan erstellt:** Di 08.12. 19:13
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 1T 6h |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 1T 9h |
-| Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 20h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 06:50 | 4T 23h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | So 13.12. 07:37 | 4T 23h |
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 5T 16h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 20:22 | 10T 12h |
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 23:14 | 10T 15h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 18h 40m |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 21h 46m |
+| Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 9h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 12h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 4T 5h |
+| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 5T 4h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 20:22 | 10T 1h |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 23:14 | 10T 4h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
@@ -54,9 +54,9 @@
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | So 13.12. 07:37 | Bowler | 6 → 7 | 6T | 140k Dunkles Elixier | Sa 19.12. 07:37 |
-| 2 | Sa 19.12. 07:37 | Ice Golem | 6 → 7 | 6T | 136k Dunkles Elixier | Fr 25.12. 07:37 |
-| 3 | Fr 25.12. 07:37 | Bowler | 7 → 8 | 6T 9h | 164k Dunkles Elixier | Do 31.12. 17:13 |
+| 1 | Sa 12.12. 07:42 | Bowler | 6 → 7 | 6T | 140k Dunkles Elixier | Fr 18.12. 07:42 |
+| 2 | Fr 18.12. 07:42 | Ice Golem | 6 → 7 | 6T | 136k Dunkles Elixier | Do 24.12. 07:42 |
+| 3 | Do 24.12. 07:42 | Bowler | 7 → 8 | 6T 9h | 164k Dunkles Elixier | Mi 30.12. 17:18 |
 | 4 | Fr 01.01. 09:00 | Giant Wizard Squad | 1 → 2 📖 mit Buch | 0m | 29,2 Mio Elixier | Fr 01.01. 09:00 |
 | 5 | Fr 01.01. 09:00 | Blitzzauber | 12 → 13 📖 mit Buch | 0m | 27,9 Mio Elixier | Fr 01.01. 09:00 |
 | 6 | Fr 01.01. 09:00 | Fledermauszauber | 5 → 6 | 6T 12h | 171k Dunkles Elixier | Do 07.01. 21:36 |
