@@ -16,7 +16,7 @@ SOURCES = [
     "https://assets.clashk.ing/static_data",
 ]
 CACHE_FILE = Path(os.environ.get("COC_CACHE_DIR", ".cache")) / "static_data.json"
-MAX_AGE = 7 * 24 * 3600
+MAX_AGE = 24 * 3600           # täglich prüfen, ob es neue Spieldaten gibt
 
 # Kategorien in der Spieldaten-Datei -> unsere Art
 SECTIONS = {
@@ -42,10 +42,26 @@ def _download() -> dict:
     raise RuntimeError(f"Spieldaten konnten nicht geladen werden: {last_err}")
 
 
+def _remote_modified() -> float | None:
+    """Last-Modified der Quelle (günstige HEAD-Anfrage)."""
+    from email.utils import parsedate_to_datetime
+    try:
+        req = urllib.request.Request(SOURCES[0], method="HEAD", headers={"User-Agent": "coc-upgrade-planner"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            lm = r.headers.get("Last-Modified")
+        return parsedate_to_datetime(lm).timestamp() if lm else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def load_raw(force: bool = False) -> dict:
     if CACHE_FILE.exists() and not force:
         age = time.time() - CACHE_FILE.stat().st_mtime
         if age < MAX_AGE:
+            return json.loads(CACHE_FILE.read_text("utf-8"))
+        remote = _remote_modified()
+        if remote and remote <= CACHE_FILE.stat().st_mtime:
+            CACHE_FILE.touch()            # Quelle unverändert → Cache weiter nutzen
             return json.loads(CACHE_FILE.read_text("utf-8"))
     try:
         data = _download()
@@ -68,6 +84,7 @@ class GameData:
             for obj in raw.get(section, []):
                 self.by_id[obj["_id"]] = obj
                 self.kind[obj["_id"]] = kind
+        self._apply_overrides()
         self._estimate_missing()
         th = self.by_id.get(1000001)
         # Wie viele Gebäude/Fallen von jeder Sorte pro Rathaus-Level erlaubt sind
@@ -78,6 +95,53 @@ class GameData:
                 for u in lvl.get("unlocks", []) or []:
                     running[u["_id"]] = running.get(u["_id"], 0) + int(u.get("quantity", 0))
                 self._unlocks[lvl["level"]] = dict(running)
+
+    def _apply_overrides(self) -> None:
+        """Eigene Level aus config.toml ([[extra_levels]]) – für neue Level, die die Quelle noch nicht kennt."""
+        import re
+        import tomllib
+        from pathlib import Path as _P
+        try:
+            cfg = tomllib.loads(_P(os.environ.get("COC_CONFIG", "config.toml")).read_text("utf-8"))
+        except Exception:  # noqa: BLE001
+            return
+        by_name = {o["name"].lower(): o for o in self.by_id.values()}
+        from .names_de import DE
+        by_name.update({de.lower(): self.by_id_name(en) for en, de in DE.items() if self.by_id_name(en)})
+
+        def secs(v) -> int:
+            if isinstance(v, (int, float)):
+                return int(v)
+            total = 0
+            for num, unit in re.findall(r"(\d+)\s*([tdhm])", str(v).lower()):
+                total += int(num) * {"t": 86400, "d": 86400, "h": 3600, "m": 60}[unit]
+            return total
+
+        for e in cfg.get("extra_levels", []) or []:
+            obj = by_name.get(str(e.get("name", "")).lower())
+            if not obj or "level" not in e:
+                continue
+            lvl = int(e["level"])
+            is_building = "build_time" in (obj["levels"][0] if obj["levels"] else {})
+            entry = next((l for l in obj["levels"] if l["level"] == lvl), None)
+            if entry is None:
+                entry = {"level": lvl}
+                obj["levels"].append(entry)
+                obj["levels"].sort(key=lambda l: l["level"])
+            entry["build_time" if is_building else "upgrade_time"] = secs(e.get("time", 0))
+            entry["build_cost" if is_building else "upgrade_cost"] = int(e.get("cost", 0))
+            if e.get("resource"):
+                entry["upgrade_resource"] = {"gold": "Gold", "elixier": "Elixir", "elixir": "Elixir",
+                                             "dunkles elixier": "Dark Elixir", "dark elixir": "Dark Elixir"}.get(
+                    str(e["resource"]).lower(), e["resource"])
+            entry["required_townhall"] = int(e.get("townhall", entry.get("required_townhall") or 0)) or None
+            for k in ("required_lab_level", "required_hero_tavern_level", "required_pet_house_level"):
+                if e.get(k.replace("required_", "")):
+                    entry[k] = int(e[k.replace("required_", "")])
+            entry["manual"] = True
+
+    def by_id_name(self, name: str):
+        return next((o for o in self.by_id.values() if o["name"] == name), None)
 
     def _estimate_missing(self) -> None:
         """Neue Level (z. B. Labor 17 / Rathaus 19) stehen teils ohne Zeit/Kosten in den Daten.

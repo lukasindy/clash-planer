@@ -155,3 +155,13 @@ building_pick = ""
 heroes_pick = ""
 fighting_pick = ""
 spells_pick = ""
+
+# Neue Level, die die Spieldaten-Quelle (ClashKing) noch nicht kennt – z. B. direkt nach einem Update.
+# Werte aus dem Spiel abschreiben. Sobald die Quelle das Level hat, kannst du den Eintrag löschen.
+# [[extra_levels]]
+# name = "Inferno-Turm"        # deutsch oder englisch
+# level = 12
+# time = "14T 12h"             # oder Sekunden
+# cost = 22000000
+# resource = "Gold"            # Gold / Elixier / Dunkles Elixier
+# townhall = 19

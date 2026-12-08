@@ -2,22 +2,22 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Di 08.12. 19:13 (vor 0m)
-- **Plan erstellt:** Di 08.12. 19:13
+- **Export vom:** Di 08.12. 19:13 (vor 43m)
+- **Plan erstellt:** Di 08.12. 19:56
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 18h 40m |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 21h 46m |
-| Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 9h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 12h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 4T 5h |
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 5T 4h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 20:22 | 10T 1h |
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 23:14 | 10T 4h |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 17h 57m |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 21h 4m |
+| Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 8h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 11h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 4T 4h |
+| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 5T 3h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 20:22 | 10T |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 23:14 | 10T 3h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
