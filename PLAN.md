@@ -11,7 +11,7 @@
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
 | Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 17h 57m |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 21h 4m |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 21h 3m |
 | Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 8h |
 | Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 11h |
 | Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 4T 4h |
