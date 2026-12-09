@@ -165,3 +165,10 @@ spells_pick = ""
 # cost = 22000000
 # resource = "Gold"            # Gold / Elixier / Dunkles Elixier
 # townhall = 19
+# Ohne time/cost wird vom vorherigen Level geschätzt (≈ in der App).
+
+# Schmiede 11 (Update 08.12.2026, ab Rathaus 18) – Zeit/Kosten noch geschätzt, bitte aus dem Spiel nachtragen
+[[extra_levels]]
+name = "Schmiede"
+level = 11
+townhall = 18

@@ -155,7 +155,7 @@ class GameData:
                     last = (t, c)
                     continue
                 real = l.get("required_lab_level") or l.get("required_hero_tavern_level") or \
-                    l.get("required_pet_house_level")
+                    l.get("required_pet_house_level") or l.get("manual")
                 if l["level"] > 1 and real and last:
                     key_t = "build_time" if "build_time" in l else "upgrade_time"
                     key_c = "build_cost" if "build_cost" in l else "upgrade_cost"
