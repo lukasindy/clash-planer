@@ -2,61 +2,61 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Di 08.12. 19:13 (vor 6h 52m)
-- **Plan erstellt:** Mi 09.12. 02:05
+- **Export vom:** Mi 09.12. 08:02 (vor 0m)
+- **Plan erstellt:** Mi 09.12. 08:02
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 11h 47m |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 14h 54m |
-| Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 2h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 5h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 3T 22h |
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 4T 21h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 20:22 | 9T 18h |
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 23:14 | 9T 21h |
+| Bauarbeiter | Luftabwehr | 10 → 11 | Mi 09.12. 19:13 | 11h 10m |
+| Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:41 | 2T 23h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | Sa 12.12. 15:39 | 3T 7h |
+| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 4T 15h |
+| Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 6T 5h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 11:22 | 9T 3h |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 14:13 | 9T 6h |
+| Bauarbeiter | Schmiede | 10 → 11 | Mo 21.12. 17:02 | 12T 8h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | Mi 09.12. 13:53 | Schmiede *(B5)* | 10 → 11 | 12T 9h | 24,8 Mio Elixier | Mo 21.12. 23:29 |
-| 2 | Mi 09.12. 17:00 | Multi-Archer Tower *(B6)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mo 21.12. 07:24 |
-| 3 | Do 10.12. 07:00 | Spiky Tower *(B4)* | 1 → 2 | 12T 9h | 408k Dunkles Elixier | Di 22.12. 16:36 |
-| 4 | So 13.12. 07:00 | Squad Barracks *(B3)* | 7 → 8 | 7T 14h | 12 Mio Elixier | So 20.12. 21:24 |
-| 5 | Fr 18.12. 20:22 | Multi-Archer Tower *(B1)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mi 30.12. 10:46 |
-| 6 | Sa 19.12. 07:00 | Spiky Tower *(B2)* | 1 → 2 | 12T 9h | 408k Dunkles Elixier | Do 31.12. 16:36 |
-| 7 | So 20.12. 21:24 | Squad Barracks *(B3)* | 8 → 9 | 8T | 12,8 Mio Elixier | Mo 28.12. 21:24 |
-| 8 | Mo 21.12. 07:24 | Bogenschützenkönigin *(B6)* | 106 → 107 | 6T 9h | 360k Dunkles Elixier | So 27.12. 17:00 |
-| 9 | Di 22.12. 07:00 | Multi-Archer Tower *(B5)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Sa 02.01. 21:24 |
-| 10 | Di 22.12. 16:36 | Luftabwehr *(B4)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Sa 02.01. 21:24 |
-| 11 | So 27.12. 17:00 | Luftabwehr *(B6)* | 11 → 12 | 3T 4h | 4 Mio Gold | Mi 30.12. 21:48 |
-| 12 | Mo 28.12. 21:24 | Squad Barracks *(B3)* | 9 → 10 | 8T 19h | 16 Mio Elixier | Mi 06.01. 16:36 |
-| 13 | Mi 30.12. 10:46 | Luftabwehr *(B1)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | So 10.01. 15:34 |
-| 14 | Mi 30.12. 21:48 | Sprungfeder *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Mi 30.12. 23:24 |
-| 15 | Do 31.12. 07:00 | Sprungfeder *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Do 31.12. 09:24 |
-| 16 | Do 31.12. 09:24 | Sprungfeder *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Do 31.12. 12:36 |
-| 17 | Do 31.12. 12:36 | Sprungfeder *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Do 31.12. 17:24 |
-| 18 | Do 31.12. 16:36 | Luftabwehr *(B2)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Mo 11.01. 21:24 |
-| 19 | Do 31.12. 17:24 | Sprungfeder *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Do 31.12. 23:48 |
-| 20 | Fr 01.01. 09:00 | Ricochet Cannon *(B6)* | 4 → 5 📖 mit Buch | 0m | 25,2 Mio Gold | Fr 01.01. 09:00 |
+| 1 | Mi 09.12. 19:13 | Multi-Archer Tower *(B5)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mo 21.12. 09:37 |
+| 2 | Sa 12.12. 15:39 | Squad Barracks *(B4)* | 7 → 8 | 7T 14h | 12 Mio Elixier | So 20.12. 06:03 |
+| 3 | Di 15.12. 13:55 | Luftabwehr *(B6)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Sa 26.12. 18:43 |
+| 4 | Fr 18.12. 11:22 | Spiky Tower *(B1)* | 1 → 2 | 12T 9h | 408k Dunkles Elixier | Mi 30.12. 20:58 |
+| 5 | Fr 18.12. 14:13 | Luftabwehr *(B3)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Di 29.12. 19:01 |
+| 6 | So 20.12. 07:00 | Squad Barracks *(B4)* | 8 → 9 | 8T | 12,8 Mio Elixier | Mo 28.12. 07:00 |
+| 7 | Mo 21.12. 09:37 | Spiky Tower *(B5)* | 1 → 2 | 12T 9h | 408k Dunkles Elixier | Sa 02.01. 19:13 |
+| 8 | Mo 21.12. 17:02 | Multi-Archer Tower *(B2)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Sa 02.01. 07:26 |
+| 9 | Sa 26.12. 18:43 | Luftabwehr *(B6)* | 11 → 12 | 3T 4h | 4 Mio Gold | Di 29.12. 23:31 |
+| 10 | Mo 28.12. 07:00 | Squad Barracks *(B4)* | 9 → 10 | 8T 19h | 16 Mio Elixier | Mi 06.01. 02:12 |
+| 11 | Di 29.12. 19:01 | Multi-Archer Tower *(B3)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | So 10.01. 09:25 |
+| 12 | Mi 30.12. 07:00 | Sprungfeder *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Mi 30.12. 08:36 |
+| 13 | Mi 30.12. 08:36 | Sprungfeder *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Mi 30.12. 11:00 |
+| 14 | Mi 30.12. 11:00 | Sprungfeder *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Mi 30.12. 14:12 |
+| 15 | Mi 30.12. 14:12 | Sprungfeder *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Mi 30.12. 19:00 |
+| 16 | Mi 30.12. 19:00 | Sprungfeder *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Do 31.12. 01:24 |
+| 17 | Mi 30.12. 20:58 | Longshot *(B1)* | 1 → 2 | 5T 14h | 14,4 Mio Elixier | Di 05.01. 11:22 |
+| 18 | Do 31.12. 07:00 | Sprungfeder *(B6)* | 7 → 8 | 9h 36m | 1,6 Mio Gold | Do 31.12. 16:36 |
+| 19 | Do 31.12. 16:36 | Sprungfeder *(B6)* | 8 → 9 | 14h 24m | 2,4 Mio Gold | Fr 01.01. 07:00 |
+| 20 | Fr 01.01. 09:00 | Luftabwehr *(B6)* | 16 → 17 📖 mit Buch | 0m | 25,6 Mio Gold | Fr 01.01. 09:00 |
 | 21 | Fr 01.01. 09:00 | Dragon Duke *(B6)* | 25 → 26 📖 mit Buch | 0m | 450k Dunkles Elixier | Fr 01.01. 09:00 |
-| 22 | Fr 01.01. 09:00 | Longshot *(B6)* | 1 → 2 | 6T 7h | 16,2 Mio Elixier | Do 07.01. 16:12 |
-| 23 | Sa 02.01. 21:24 | Ricochet Cannon *(B5)* | 4 → 5 | 12T 14h | 25,2 Mio Gold | Fr 15.01. 11:48 |
-| 24 | Sa 02.01. 21:24 | Ricochet Cannon *(B4)* | 4 → 5 | 12T 14h | 25,2 Mio Gold | Fr 15.01. 11:48 |
-| 25 | Mi 06.01. 16:36 | Squad Barracks *(B3)* | 10 → 11 | 11T 11h | 22,1 Mio Elixier | Mo 18.01. 04:00 |
-| … | | *noch 159 weitere Schritte* | | | | |
+| 22 | Fr 01.01. 09:00 | Luftabwehr *(B6)* | 12 → 13 | 4T 12h | 7,2 Mio Gold | Di 05.01. 21:00 |
+| 23 | Sa 02.01. 07:26 | Ricochet Cannon *(B2)* | 4 → 5 | 12T 14h | 25,2 Mio Gold | Do 14.01. 21:50 |
+| 24 | Sa 02.01. 19:13 | Ricochet Cannon *(B5)* | 4 → 5 | 12T 14h | 25,2 Mio Gold | Fr 15.01. 09:37 |
+| 25 | Di 05.01. 11:22 | Ricochet Cannon *(B1)* | 4 → 5 | 11T 21h | 23,8 Mio Gold | So 17.01. 08:58 |
+| … | | *noch 157 weitere Schritte* | | | | |
 
 ## 🧪 Labor – nächste Schritte
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | Sa 12.12. 07:42 | Golem | 13 → 14 | 5T 4h | 128k Dunkles Elixier | Do 17.12. 12:30 |
-| 2 | Do 17.12. 12:30 | Schweinereiter | 13 → 14 | 5T 4h | 124k Dunkles Elixier | Di 22.12. 17:18 |
-| 3 | Di 22.12. 17:18 | Fledermauszauber | 5 → 6 | 5T 14h | 112k Dunkles Elixier | Mo 28.12. 07:42 |
+| 1 | Sa 12.12. 07:41 | Golem | 13 → 14 | 5T 4h | 128k Dunkles Elixier | Do 17.12. 12:29 |
+| 2 | Do 17.12. 12:29 | Schweinereiter | 13 → 14 | 5T 4h | 124k Dunkles Elixier | Di 22.12. 17:17 |
+| 3 | Di 22.12. 17:17 | Fledermauszauber | 5 → 6 | 5T 14h | 112k Dunkles Elixier | Mo 28.12. 07:41 |
 | 4 | Fr 01.01. 09:00 | Flame Flinger | 5 → 6 📖 mit Buch | 0m | 27,9 Mio Elixier | Fr 01.01. 09:00 |
 | 5 | Fr 01.01. 09:00 | Totem Spell | 4 → 5 📖 mit Buch | 0m | 27,9 Mio Elixier | Fr 01.01. 09:00 |
 | 6 | Fr 01.01. 09:00 | Bowler | 6 → 7 | 6T 7h | 130k Dunkles Elixier | Do 07.01. 16:12 |
@@ -91,7 +91,7 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 184 | Mi 25.08. 02:12 | 812,8 Mio Elixier, 1,21 Mrd Gold, 16,5 Mio Dunkles Elixier |
+| Bauarbeiter | 182 | Mi 18.08. 16:36 | 1,22 Mrd Gold, 783,9 Mio Elixier, 16,2 Mio Dunkles Elixier |
 | Labor | 85 | Fr 23.06. 16:36 | 11,7 Mio Dunkles Elixier, 892,8 Mio Elixier |
 | Begleiterhaus | 0 | So 13.12. 23:55 | – |
 
