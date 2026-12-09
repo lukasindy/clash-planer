@@ -167,8 +167,11 @@ spells_pick = ""
 # townhall = 19
 # Ohne time/cost wird vom vorherigen Level geschätzt (≈ in der App).
 
-# Schmiede 11 (Update 08.12.2026, ab Rathaus 18) – Zeit/Kosten noch geschätzt, bitte aus dem Spiel nachtragen
+# Schmiede 11 (Update 08.12.2026, ab Rathaus 18) – Grundwerte ohne Boost, aus dem Spiel
 [[extra_levels]]
 name = "Schmiede"
 level = 11
+time = "15T 12h"
+cost = 31000000
+resource = "Elixier"
 townhall = 18
