@@ -84,6 +84,7 @@ class GameData:
             for obj in raw.get(section, []):
                 self.by_id[obj["_id"]] = obj
                 self.kind[obj["_id"]] = kind
+        self._shift_research()
         self._apply_overrides()
         self._estimate_missing()
         th = self.by_id.get(1000001)
@@ -95,6 +96,27 @@ class GameData:
                 for u in lvl.get("unlocks", []) or []:
                     running[u["_id"]] = running.get(u["_id"], 0) + int(u.get("quantity", 0))
                 self._unlocks[lvl["level"]] = dict(running)
+
+    def _shift_research(self) -> None:
+        """Bei Truppen, Zaubern, Belagerung, Helden, Begleitern und Wächtern stehen Zeit/Kosten in der
+        Quelle (wie in den Spiel-CSVs) beim AUSGANGS-Level: Eintrag L = Upgrade L → L+1, das Max-Level hat 0.
+        Der Planer rechnet mit „Eintrag L = Upgrade auf L“ (wie bei Gebäuden) → um eins nach oben schieben.
+        Anforderungen (Rathaus/Labor/…) gelten dagegen schon für das Ziel-Level und bleiben."""
+        keys = ("upgrade_time", "upgrade_cost", "upgrade_resource")
+        for obj in self.by_id.values():
+            levels = sorted(obj.get("levels", []) or [], key=lambda l: l["level"])
+            if not levels or "upgrade_time" not in levels[0] or obj.get("_shifted"):
+                continue
+            prev = {k: None for k in keys}
+            for l in levels:
+                cur = {k: l.get(k) for k in keys}
+                for k in keys:
+                    if prev[k] is None and k != "upgrade_resource":
+                        l[k] = 0
+                    elif prev[k] is not None:
+                        l[k] = prev[k]
+                prev = cur
+            obj["_shifted"] = True
 
     def _apply_overrides(self) -> None:
         """Eigene Level aus config.toml ([[extra_levels]]) – für neue Level, die die Quelle noch nicht kennt."""
