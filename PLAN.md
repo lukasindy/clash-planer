@@ -2,16 +2,16 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Di 08.12. 19:13 (vor 6h 49m)
-- **Plan erstellt:** Mi 09.12. 02:02
+- **Export vom:** Di 08.12. 19:13 (vor 6h 52m)
+- **Plan erstellt:** Mi 09.12. 02:05
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 11h 51m |
-| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 14h 57m |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 13:53 | 11h 47m |
+| Bauarbeiter | Firecracker Tower | 1 → 2 | Mi 09.12. 17:00 | 14h 54m |
 | Bauarbeiter | Luftabwehr | 10 → 11 | Do 10.12. 04:13 | 1T 2h |
 | Labor 🧑‍🔧 *(mit Helfer)* | Ballon | 13 → 14 | Sa 12.12. 07:42 | 3T 5h |
 | Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 6 → 7 | So 13.12. 00:39 | 3T 22h |
