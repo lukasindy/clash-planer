@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1797059836,
+ "timestamp": 1797080299,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 77078
+   "helper_cooldown": 56718
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 77078
+   "helper_cooldown": 56718
   },
   {
    "data": 93000002,
@@ -39,7 +39,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 529490
+   "timer": 509027
   },
   {
    "data": 1000013,
@@ -49,12 +49,12 @@
   {
    "data": 1000070,
    "lvl": 10,
-   "timer": 809119
+   "timer": 788656
   },
   {
    "data": 1000079,
    "lvl": 3,
-   "timer": 539779
+   "timer": 519316
   },
   {
    "data": 1000097,
@@ -114,14 +114,13 @@
   },
   {
    "data": 1000106,
-   "lvl": 6,
-   "timer": 26506,
-   "helper_recurrent": true
+   "lvl": 7,
+   "timer": 655192
   },
   {
    "data": 1000012,
    "lvl": 11,
-   "timer": 53202
+   "timer": 32739
   },
   {
    "data": 1000000,
@@ -614,10 +613,6 @@
  ],
  "obstacles": [
   {
-   "data": 8000000,
-   "cnt": 2
-  },
-  {
    "data": 8000079,
    "cnt": 1
   },
@@ -668,10 +663,6 @@
   {
    "data": 8000113,
    "cnt": 1
-  },
-  {
-   "data": 8000114,
-   "cnt": 12
   },
   {
    "data": 8000115,
@@ -882,6 +873,10 @@
   {
    "data": 4000200,
    "lvl": 1
+  },
+  {
+   "data": 4000201,
+   "lvl": 1
   }
  ],
  "siege_machines": [
@@ -926,7 +921,7 @@
   {
    "data": 28000000,
    "lvl": 100,
-   "timer": 279481
+   "timer": 259018
   },
   {
    "data": 28000001,
@@ -946,14 +941,14 @@
   },
   {
    "data": 28000007,
-   "lvl": 25
+   "lvl": 26
   }
  ],
  "spells": [
   {
    "data": 26000000,
    "lvl": 12,
-   "timer": 695029,
+   "timer": 674566,
    "helper_recurrent": true
   },
   {
@@ -1069,7 +1064,7 @@
   {
    "data": 73000011,
    "lvl": 14,
-   "timer": 142674
+   "timer": 122211
   },
   {
    "data": 73000016,
@@ -1259,7 +1254,7 @@
   },
   {
    "data": 90000063,
-   "lvl": 1
+   "lvl": 15
   }
  ],
  "house_parts": [
