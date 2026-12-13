@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-12-13.2";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-13.3";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -616,8 +616,8 @@ function render() {
   // Navigation unten
   let nav = $("#navbar");
   if (!nav) { nav = document.createElement("nav"); nav.id = "navbar"; nav.className = "navbar"; document.body.appendChild(nav); }
-  const tabs = [["jetzt", UI("1000001") || "🏠", "Jetzt"], ["buch", UI("book_everything") || "📖", "Bücher-Tag"],
-                ["schritte", UI("ui_clock") || "📅", "Plan"], ["ausr", UI("1000070") || "⚒️", "Ausrüstung"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
+  const tabs = [["jetzt", UI("1000001") || "🏠", "Jetzt"], ["schritte", UI("ui_clock") || "📅", "Plan"],
+                ["buch", UI("book_everything") || "📖", "Bücher-Tag"], ["ausr", UI("1000070") || "⚒️", "Ausrüstung"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
   nav.innerHTML = tabs.map(([k, i, l]) => `<button data-tab="${k}"><span class="ni">${i}</span>${l}${k === "jetzt" ? '<span class="dot" id="freedot" style="display:none"></span>' : ""}</button>`).join("");
   nav.querySelectorAll("button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
   showTab(currentTab, true);

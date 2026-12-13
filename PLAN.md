@@ -2,15 +2,15 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 13.12. 15:23 (vor 8m)
-- **Plan erstellt:** So 13.12. 15:31
+- **Export vom:** So 13.12. 15:23 (vor 10m)
+- **Plan erstellt:** So 13.12. 15:33
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 8h 23m |
+| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 8h 21m |
 | Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 1T 22h |
 | Bauarbeiter | Luftabwehr | 12 → 13 | Mi 16.12. 23:05 | 3T 7h |
 | Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 4T 5h |
