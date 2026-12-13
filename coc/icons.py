@@ -90,6 +90,7 @@ ITEMS = {"book_building": "Book_of_Building.png", "book_heroes": "Book_of_Heroes
          "res_gold": "Gold.png", "res_elixir": "Elixir.png", "res_dark": "Dark_Elixir.png", "res_gem": "Gem.png",
          "ui_builder": "Builder.png", "ui_research": "Research_Potion.png", "ui_pets": "Pet_Potion.png",
          "ui_builder_potion": "Builder_Potion.png", "ui_clock": "Clock_Tower10.png", "ui_wall_ring": "Wall_Ring.png",
+         "ore_shiny": "Shiny_Ore.png", "ore_glowy": "Glowy_Ore.png", "ore_starry": "Starry_Ore.png",
          # Helfer
          "93000000": "Builder's_Apprentice_info.png", "93000001": "Lab_Assistant_info.png",
          "93000002": "Alchemist_info.png", "93000003": "Prospector_info1.png"}
@@ -109,6 +110,29 @@ def download_items(out_dir: str = "docs/icons", size: int = 96) -> dict:
         if ext:
             (out / f"{key}.{ext}").write_bytes(data)
             index[key] = f"{key}.{ext}"
+    return index
+
+
+def download_equipment(raw: dict, out_dir: str = "docs/icons", size: int = 96) -> dict:
+    """Heldenausrüstung: Bild heißt im Wiki wie die Ausrüstung, z. B. Giant_Gauntlet.png."""
+    out = Path(out_dir)
+    names = {o["_id"]: o["name"] for o in raw.get("equipment", [])}
+    names.setdefault(90000063, "Blizzard Axe")
+    files = {i: n.replace(" ", "_") + ".png" for i, n in names.items()}
+    urls = _file_urls(sorted(set(files.values())), size)
+    index = {}
+    for i, f in files.items():
+        url = urls.get(f.replace("_", " ")) or urls.get(f)
+        if not url:
+            continue
+        try:
+            data = _get(url)
+        except Exception:  # noqa: BLE001
+            continue
+        ext = _ext(data)
+        if ext:
+            (out / f"{i}.{ext}").write_bytes(data)
+            index[str(i)] = f"{i}.{ext}"
     return index
 
 
@@ -202,6 +226,7 @@ def download_icons(raw: dict, out_dir: str = "docs/icons", size: int = 96) -> di
             misses.append(name)
     try:
         index.update(download_items(out_dir, size))
+        index.update(download_equipment(raw, out_dir, size))
         index.update(download_townhalls(out_dir))
     except Exception:  # noqa: BLE001
         pass

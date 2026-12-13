@@ -2,22 +2,22 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Sa 12.12. 23:05 (vor 0m)
-- **Plan erstellt:** Sa 12.12. 23:05
+- **Export vom:** Sa 12.12. 23:05 (vor 14h 28m)
+- **Plan erstellt:** So 13.12. 13:33
 
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 1T |
-| Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 2T 14h |
-| Bauarbeiter | Luftabwehr | 12 → 13 | Mi 16.12. 23:05 | 3T 23h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 4T 22h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 11:22 | 5T 12h |
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 14:13 | 5T 15h |
-| Bauarbeiter | Squad Barracks | 7 → 8 | So 20.12. 03:58 | 7T 4h |
-| Bauarbeiter | Schmiede | 10 → 11 | Mo 21.12. 17:02 | 8T 17h |
+| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 10h 21m |
+| Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 2T |
+| Bauarbeiter | Luftabwehr | 12 → 13 | Mi 16.12. 23:05 | 3T 9h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 4T 7h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 11:22 | 4T 21h |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 14:13 | 5T |
+| Bauarbeiter | Squad Barracks | 7 → 8 | So 20.12. 03:58 | 6T 14h |
+| Bauarbeiter | Schmiede | 10 → 11 | Mo 21.12. 17:02 | 8T 3h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 

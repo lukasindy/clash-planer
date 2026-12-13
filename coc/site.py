@@ -195,6 +195,79 @@ def _helpers(raw_static: dict, v: Village, now: float) -> list:
     return out
 
 
+# Ausrüstung, die die Spieldaten-Quelle noch nicht kennt (neu im Dezember-Update)
+EQUIP_EXTRA = {
+    90000063: {"name": "Blizzard Axe", "hero": "Barbarian King", "rarity": "Legendary", "max": 33,
+               "total": {"shiny_ore": 79760, "glowy_ore": 5100, "starry_ore": 705}},
+}
+# Deutsche Namen, die in der Übersetzungsdatei fehlen
+EQUIP_DE_FILE = Path("coc/equipment_de.json")
+RARITY_MAX = {"Common": 18, "Epic": 27, "Legendary": 33}
+HERO_ORDER = ["Barbarian King", "Archer Queen", "Minion Prince", "Grand Warden", "Royal Champion", "Dragon Duke"]
+
+
+def _equipment(raw_static: dict, v: Village) -> dict:
+    """Heldenausrüstung: Level, Maximum (Schmiede/Rathaus) und Erz bis zum Maximum."""
+    have = {int(r["data"]): int(r.get("lvl", 1)) for r in (v.raw.get("equipment") or [])}
+    smith = v.level_of(1000070) if hasattr(v, "level_of") else 0
+    try:
+        de = json.loads(EQUIP_DE_FILE.read_text("utf-8"))
+    except Exception:  # noqa: BLE001
+        de = {}
+    heroes = {h["name"]: h["_id"] for h in raw_static.get("heroes", [])}
+    hero_lvl = {}
+    for h in (v.raw.get("heroes") or []):
+        hero_lvl[int(h["data"])] = int(h.get("lvl", 1))
+    defs = {o["_id"]: o for o in raw_static.get("equipment", [])}
+    items = []
+    for eid, lvl in have.items():
+        o = defs.get(eid)
+        it = {"id": eid, "level": lvl}
+        if o:
+            levels = sorted(o.get("levels", []), key=lambda l: l["level"])
+            cap = max(l["level"] for l in levels)
+            allowed = max((l["level"] for l in levels
+                           if (l.get("required_townhall") or 0) <= v.th
+                           and (l.get("required_blacksmith_level") or 0) <= (smith or 99)), default=lvl)
+            ore = {"shiny_ore": 0, "glowy_ore": 0, "starry_ore": 0}
+            # Kosten stehen beim Ausgangs-Level (L → L+1)
+            for l in levels:
+                if lvl <= l["level"] < allowed and isinstance(l.get("upgrade_cost"), dict):
+                    for k in ore:
+                        ore[k] += int(l["upgrade_cost"].get(k, 0) or 0)
+            nxt = next((l.get("upgrade_cost") for l in levels if l["level"] == lvl), None)
+            need_smith = next((l.get("required_blacksmith_level") for l in levels if l["level"] == lvl + 1), None)
+            it.update(name=o["name"], hero=o.get("hero"), rarity=o.get("rarity"), max=cap, allowed=max(allowed, lvl),
+                      ore=ore, next=nxt if lvl < allowed else None,
+                      blockedBy=need_smith if lvl >= allowed and lvl < cap else None)
+        elif eid in EQUIP_EXTRA:
+            x = EQUIP_EXTRA[eid]
+            it.update(name=x["name"], hero=x["hero"], rarity=x["rarity"], max=x["max"],
+                      allowed=x["max"] if smith >= 11 else min(30, x["max"]), ore=None, total=x.get("total"),
+                      blockedBy=11 if smith < 11 and lvl >= 30 else None)
+        else:
+            it.update(name=f"Neue Ausrüstung #{eid - 90000000}", hero=None, rarity=None, max=None, allowed=None,
+                      ore=None, unknown=True)
+        it["de"] = de.get(it["name"], it["name"])
+        it["heroId"] = heroes.get(it.get("hero"))
+        items.append(it)
+    rank = {"Legendary": 0, "Epic": 1, "Common": 2, None: 3}
+    groups = []
+    for hero in HERO_ORDER + [None]:
+        its = [i for i in items if i.get("hero") == hero]
+        if not its:
+            continue
+        its.sort(key=lambda i: (rank.get(i.get("rarity"), 3), -(i["level"])))
+        hid = heroes.get(hero)
+        groups.append({"hero": hero, "heroDe": de_name(hero) if hero else "Unbekannt", "heroId": hid, "heroLevel": hero_lvl.get(hid), "items": its})
+    tot = {"shiny_ore": 0, "glowy_ore": 0, "starry_ore": 0}
+    for i in items:
+        for k, n in (i.get("ore") or {}).items():
+            tot[k] += n
+    return {"smith": smith, "groups": groups, "total": tot,
+            "maxed": sum(1 for i in items if i.get("max") and i["level"] >= i["max"]), "count": len(items)}
+
+
 def gd_name(raw_static: dict, data_id: int) -> str:
     for sec in ("buildings", "traps", "troops", "spells", "heroes", "pets", "guardians"):
         for o in raw_static.get(sec, []):
@@ -241,6 +314,7 @@ def site_data(gd: GameData, v: Village, plan: Plan, cfg: Config, now: float) -> 
         "advice": _advice(gd, v, cfg, now),
         "walls": _walls(gd, v),
         "helpers": _helpers(_raw_static(), v, now),
+        "equipment": _equipment(_raw_static(), v),
         "running": running,
         "steps": [_step(s) for s in sorted(plan.steps, key=lambda s: s.start)[:MAX_STEPS]],
         "stepCount": {q: len(plan.for_queue(q)) for q in QUEUES},

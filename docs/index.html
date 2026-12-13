@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-12-01.2";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-13.1";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -516,6 +516,51 @@ function renderHelpers() {
   }).join("")}</div>`;
 }
 
+let equipAll = false;
+const RAR = {Common: ["Gewöhnlich", "#9aa3ad"], Epic: ["Episch", "#b57cff"], Legendary: ["Legendär", "#ff9f2e"]};
+const ORE = [["shiny_ore", "ore_shiny", "Glänzendes Erz"], ["glowy_ore", "ore_glowy", "Leuchtendes Erz"], ["starry_ore", "ore_starry", "Sternenerz"]];
+const oreTxt = o => o ? ORE.filter(([k]) => o[k]).map(([k, ic, l]) => `<span style="white-space:nowrap">${fmtNum(o[k])} ${UI(ic, "ui-xs") || l}</span>`).join(" ") : "";
+function renderEquip() {
+  const box = $("#equip"); if (!box) return;
+  const E = D.equipment;
+  if (!E || !E.count) { box.innerHTML = `<div class="more">Keine Ausrüstung im Export.</div>`; return; }
+  const open = i => !i.max || i.level < i.max;
+  const row = i => {
+    const r = RAR[i.rarity] || ["?", "#888"], cap = i.max || i.level, pct = Math.round(i.level / cap * 100);
+    const maxed = i.max && i.level >= i.max;
+    let info;
+    if (i.unknown) info = "Noch nicht in den Spieldaten";
+    else if (maxed) info = `<span style="color:var(--ok)">maximal ✓</span>`;
+    else if (i.ore && (i.ore.shiny_ore || i.ore.glowy_ore || i.ore.starry_ore))
+      info = `bis ${i.allowed}: ${oreTxt(i.ore)}` + (i.next ? `<br>nächstes Level: ${oreTxt(i.next)}` : "");
+    else if (i.total) info = `alles von 1 bis ${i.max}: ${oreTxt(i.total)} · Kosten je Level noch unbekannt`;
+    else info = "";
+    if (i.blockedBy) info += `${info ? "<br>" : ""}<span style="color:var(--warn)">weiter ab Schmiede ${i.blockedBy}</span>`;
+    else if (!maxed && i.allowed && i.allowed < cap) info += `${info ? "<br>" : ""}<span class="mute">Level ${i.allowed + 1}–${cap} später (Schmiede/Rathaus)</span>`;
+    return `<div class="li" style="grid-template-columns:38px 1fr auto!important"><div>${ico(i)}</div>
+      <div><div class="sname">${esc(i.de)} <span class="badge" style="background:none;border:1px solid ${r[1]};color:${r[1]}">${r[0]}</span></div>
+      <div class="bar" style="margin:5px 0 4px"><i style="width:${pct}%;${maxed ? "background:linear-gradient(90deg,#3f9a47,var(--ok))" : `background:${r[1]}`}"></i></div>
+      <div class="t">${info}</div></div>
+      <div class="lvl" style="text-align:right;white-space:nowrap">${i.level}<span class="mute">/${cap}</span></div></div>`;
+  };
+  const tot = E.total || {};
+  box.innerHTML = `<div class="card">
+      <div class="row" style="align-items:center"><div class="sname-wrap">${UI("1000070", "ic")}
+        <div><div class="sname">${E.maxed} von ${E.count} maximal</div><div class="t mute" style="font-size:12px">Schmiede Level ${E.smith}</div></div></div>
+        <div class="cd">${Math.round(E.maxed / E.count * 100)}%</div></div>
+      ${tot.shiny_ore || tot.glowy_ore || tot.starry_ore ? `<div class="sub" style="margin-top:10px"><span>Erz bis alles maximal ist: <b style="color:var(--text)">${oreTxt(tot)}</b></span></div>` : ""}
+    </div>
+    <div class="seg" id="eqseg" style="margin:12px 0 4px"><button data-a="0" class="${equipAll ? "" : "on"}">Noch offen</button><button data-a="1" class="${equipAll ? "on" : ""}">Alle</button></div>
+    ${E.groups.map(g => {
+      const its = g.items.filter(i => equipAll || open(i));
+      const done = g.items.length - g.items.filter(open).length;
+      return `<h2 style="font-size:17px">${g.heroId ? UI(String(g.heroId)) : ""} ${esc(g.heroDe)}${g.heroLevel ? ` <span class="lvl">Level ${g.heroLevel}</span>` : ""}</h2>
+        <div class="list">${its.map(row).join("") || ""}${!equipAll && done ? `<div class="more">${done}× maximal ✓</div>` : ""}</div>`;
+    }).join("")}
+    <div class="detail">Erz-Kosten ohne Rabatte, bis zum Level, das deine Schmiede und dein Rathaus jetzt erlauben. Wie viel Erz du hast, steht nicht im Export.</div>`;
+  box.querySelectorAll("#eqseg button").forEach(b => b.onclick = () => { equipAll = b.dataset.a === "1"; renderEquip(); });
+}
+
 function renderTotals() {
   $("#tot").innerHTML = ["builder", "lab", "pets"].filter(q => D.capacity[q]).map(q => {
     const f = D.finish[q], c = D.costs[q] || {};
@@ -560,20 +605,21 @@ function render() {
     <h2>${UI("1000010")} Mauern</h2><div id="walls"></div>
     <h2>${UI("ui_builder_potion")} Bis alles fertig ist</h2><div class="tot" id="tot"></div>
   </div>
+  <div class="pane" data-pane="ausr"><h2>${UI("1000070")} Heldenausrüstung</h2><div id="equip"></div></div>
   <div class="pane" data-pane="tipps"><h2>${UI("res_gem")} Wofür lohnt sich …?</h2><div id="advice"></div></div>
   <footer>Nicht offiziell und nicht von Supercell bewilligt · <a href="https://supercell.com/en/fan-content-policy/de">Fan-Content-Richtlinien</a></footer></div>`;
   $("#tlseg").querySelectorAll("button").forEach(b => {
     b.classList.toggle("on", +b.dataset.d === tlDays);
     b.onclick = () => { tlDays = +b.dataset.d; $("#tlseg").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); renderTimeline(); };
   });
-  renderNow(); renderHelpers(); renderTimeline(); renderBooks(); renderList(); renderWalls(); renderTotals(); renderAdvice(); tick();
+  renderNow(); renderHelpers(); renderTimeline(); renderBooks(); renderList(); renderWalls(); renderTotals(); renderAdvice(); renderEquip(); tick();
   const wc = $("#wallchip"); if (wc) wc.onclick = () => { showTab("schritte"); setTimeout(() => { const el = $("#walls"); if (el) $("#app").scrollTop = el.offsetTop - 70; }, 50); };
   $("#refresh").onclick = () => load(true);
   // Navigation unten
   let nav = $("#navbar");
   if (!nav) { nav = document.createElement("nav"); nav.id = "navbar"; nav.className = "navbar"; document.body.appendChild(nav); }
   const tabs = [["jetzt", UI("1000001") || "🏠", "Jetzt"], ["zeit", UI("ui_clock") || "📅", "Zeitleiste"], ["buch", UI("book_everything") || "📖", "Bücher-Tag"],
-                ["schritte", UI("1000015") || "📋", "Schritte"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
+                ["schritte", UI("1000015") || "📋", "Schritte"], ["ausr", UI("1000070") || "⚒️", "Ausrüstung"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
   nav.innerHTML = tabs.map(([k, i, l]) => `<button data-tab="${k}"><span class="ni">${i}</span>${l}${k === "jetzt" ? '<span class="dot" id="freedot" style="display:none"></span>' : ""}</button>`).join("");
   nav.querySelectorAll("button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
   showTab(currentTab, true);
