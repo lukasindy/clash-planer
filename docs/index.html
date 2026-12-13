@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-12-13.1";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-13.2";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -595,12 +595,10 @@ function render() {
     <h2>${UI("ui_clock")} Läuft gerade</h2><div id="now"></div>
     <h2>${UI("93000000")} Helfer</h2><div id="helpers"></div>
   </div>
-  <div class="pane" data-pane="zeit">
-    <div class="tl-head"><h2>${UI("ui_clock")} Zeitleiste</h2><div class="seg" id="tlseg"><button data-d="7">7 Tage</button><button data-d="30">30 Tage</button></div></div>
-    <div class="tl" id="tl"></div><div class="detail" id="detail">Tippe auf einen Balken für Details. Volle Balken laufen, gestrichelte sind geplant.</div>
-  </div>
   <div class="pane" data-pane="buch"><div id="books"></div></div>
   <div class="pane" data-pane="schritte">
+    <div class="tl-head"><h2>${UI("ui_clock")} Zeitleiste</h2><div class="seg" id="tlseg"><button data-d="7">7 Tage</button><button data-d="30">30 Tage</button></div></div>
+    <div class="tl" id="tl"></div><div class="detail" id="detail">Tippe auf einen Balken für Details. Volle Balken laufen, gestrichelte sind geplant.</div>
     <h2>${UI("1000015")} Nächste Schritte</h2><div class="tabs" id="tabs"></div><div class="list" id="list"></div>
     <h2>${UI("1000010")} Mauern</h2><div id="walls"></div>
     <h2>${UI("ui_builder_potion")} Bis alles fertig ist</h2><div class="tot" id="tot"></div>
@@ -618,8 +616,8 @@ function render() {
   // Navigation unten
   let nav = $("#navbar");
   if (!nav) { nav = document.createElement("nav"); nav.id = "navbar"; nav.className = "navbar"; document.body.appendChild(nav); }
-  const tabs = [["jetzt", UI("1000001") || "🏠", "Jetzt"], ["zeit", UI("ui_clock") || "📅", "Zeitleiste"], ["buch", UI("book_everything") || "📖", "Bücher-Tag"],
-                ["schritte", UI("1000015") || "📋", "Schritte"], ["ausr", UI("1000070") || "⚒️", "Ausrüstung"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
+  const tabs = [["jetzt", UI("1000001") || "🏠", "Jetzt"], ["buch", UI("book_everything") || "📖", "Bücher-Tag"],
+                ["schritte", UI("ui_clock") || "📅", "Plan"], ["ausr", UI("1000070") || "⚒️", "Ausrüstung"], ["tipps", UI("res_gem") || "💡", "Tipps"]];
   nav.innerHTML = tabs.map(([k, i, l]) => `<button data-tab="${k}"><span class="ni">${i}</span>${l}${k === "jetzt" ? '<span class="dot" id="freedot" style="display:none"></span>' : ""}</button>`).join("");
   nav.querySelectorAll("button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
   showTab(currentTab, true);
@@ -628,12 +626,13 @@ function render() {
 
 let currentTab = (() => { try { return localStorage.getItem("clash-tab") || "jetzt"; } catch (e) { return "jetzt"; } })();
 function showTab(t, noScroll) {
+  if (t === "zeit") t = "schritte";   // Zeitleiste ist jetzt Teil vom Plan
   currentTab = t;
   try { localStorage.setItem("clash-tab", t); } catch (e) {}
   document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.dataset.pane === t));
   document.querySelectorAll("#navbar button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
   const chips = $("#chips"); if (chips) chips.style.display = t === "jetzt" ? "" : "none";
-  if (t === "zeit") renderTimeline();
+  if (t === "schritte") renderTimeline();
   if (!noScroll) $("#app").scrollTop = 0;
 }
 
