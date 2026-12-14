@@ -4,6 +4,8 @@
   "export_ts": 1797171803.0,
   "last_reminder": 0,
   "recommended": [],
-  "sent": {},
+  "sent": {
+    "pets:end:1797202510:581": 1797228144.7105489
+  },
   "stale_warned": false
 }

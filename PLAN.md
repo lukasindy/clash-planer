@@ -2,22 +2,22 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 13.12. 15:23 (vor 10m)
-- **Plan erstellt:** So 13.12. 15:33
+- **Export vom:** So 13.12. 15:23 (vor 15h 39m)
+- **Plan erstellt:** Mo 14.12. 07:02
 
+> ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
 ## ⏳ Läuft gerade
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Begleiterhaus | Angry Jelly | 14 → 15 | So 13.12. 23:55 | 8h 21m |
-| Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 1T 22h |
-| Bauarbeiter | Luftabwehr | 12 → 13 | Mi 16.12. 23:05 | 3T 7h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 4T 5h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 7 → 8 | Fr 18.12. 06:28 | 4T 14h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 11:22 | 4T 19h |
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 14:13 | 4T 22h |
-| Bauarbeiter | Schmiede | 10 → 11 | Mo 21.12. 17:02 | 8T 1h |
+| Bauarbeiter | Barbarenkönig | 100 → 101 | Di 15.12. 13:55 | 1T 6h |
+| Bauarbeiter | Luftabwehr | 12 → 13 | Mi 16.12. 23:05 | 2T 16h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 3T 14h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad Barracks | 7 → 8 | Fr 18.12. 06:28 | 3T 23h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 18.12. 11:22 | 4T 4h |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Fr 18.12. 14:13 | 4T 7h |
+| Bauarbeiter | Schmiede | 10 → 11 | Mo 21.12. 17:02 | 7T 10h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
@@ -81,19 +81,13 @@
 | 25 | Fr 09.04. 17:48 | Ice Golem | 8 → 9 | 6T 19h | 180k Dunkles Elixier | Fr 16.04. 13:00 |
 | … | | *noch 60 weitere Schritte* | | | | |
 
-## 🐾 Begleiterhaus – nächste Schritte
-
-| # | Start | Was | Level | Dauer | Kosten | fertig |
-|---|---|---|---|---|---|---|
-| – | | nichts mehr zu tun auf diesem Rathaus-Level 🎉 | | | | |
-
 ## 📊 Bis alles für Rathaus 19 fertig ist
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
 | Bauarbeiter | 177 | Mi 18.08. 16:36 | 1,21 Mrd Gold, 15,3 Mio Dunkles Elixier, 774,5 Mio Elixier |
 | Labor | 85 | Do 13.07. 02:48 | 12,5 Mio Dunkles Elixier, 852,8 Mio Elixier |
-| Begleiterhaus | 0 | So 13.12. 23:55 | – |
+| Begleiterhaus | 0 | – | – |
 
 ## 🧱 Mauern
 
