@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Do 17.12. 18:01 (vor 0m)
-- **Plan erstellt:** Do 17.12. 18:01
+- **Export vom:** Do 17.12. 18:01 (vor 1h 48m)
+- **Plan erstellt:** Do 17.12. 19:49
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,13 +11,13 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Do 17.12. 20:13 | 2h 11m |
-| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 3h 19m |
-| Bauarbeiter | Luftabwehr | 13 → 14 | So 20.12. 14:06 | 2T 20h |
-| Bauarbeiter | Schmiede | 10 → 11 | So 20.12. 23:02 | 3T 5h |
-| Bauarbeiter | Squad Barracks | 8 → 9 | Fr 25.12. 18:00 | 7T 23h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 08:25 | 8T 14h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 22:00 | 11T 3h |
+| Bauarbeiter | Multi-Gear Tower | 3 → 4 | Do 17.12. 20:13 | 23m |
+| Labor 🧑‍🔧 *(mit Helfer)* | Blitzzauber | 12 → 13 | Do 17.12. 21:21 | 1h 32m |
+| Bauarbeiter | Luftabwehr | 13 → 14 | So 20.12. 14:06 | 2T 18h |
+| Bauarbeiter | Schmiede | 10 → 11 | So 20.12. 23:02 | 3T 3h |
+| Bauarbeiter | Squad Barracks | 8 → 9 | Fr 25.12. 18:00 | 7T 22h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 08:25 | 8T 12h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 22:00 | 11T 2h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 

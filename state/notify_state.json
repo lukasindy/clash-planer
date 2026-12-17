@@ -5,7 +5,8 @@
   "last_reminder": 0,
   "recommended": [],
   "sent": {
-    "pets:free:0": 1797526892.5670333
+    "pets:free:0": 1797526892.5670333,
+    "soon:builder:1797534792:8": 1797533352.2861245
   },
   "stale_warned": false
 }
