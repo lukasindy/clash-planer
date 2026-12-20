@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 20.12. 13:46 (vor 5h 11m)
-- **Plan erstellt:** So 20.12. 18:57
+- **Export vom:** So 20.12. 13:46 (vor 5h 12m)
+- **Plan erstellt:** So 20.12. 18:58
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,7 +11,7 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Schmied | 10 → 11 | So 20.12. 22:02 | 3h 4m |
+| Bauarbeiter | Schmied | 10 → 11 | So 20.12. 22:02 | 3h 3m |
 | Labor 🧑‍🔧 *(mit Helfer)* | Wurzelkriegerin | 4 → 5 | Di 22.12. 21:10 | 2T 2h |
 | Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 8 → 9 | Mi 23.12. 17:00 | 2T 22h |
 | Bauarbeiter | Luftabwehr | 14 → 15 | Sa 26.12. 03:45 | 5T 8h |
