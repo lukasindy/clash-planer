@@ -166,7 +166,7 @@ footer a{color:var(--mute)}
 <div id="app"><div class="empty">Lade…</div></div>
 
 <script>
-const APP_VERSION = "2026-12-13.3";   // bei jeder Änderung an dieser Datei erhöhen
+const APP_VERSION = "2026-12-20.1";   // bei jeder Änderung an dieser Datei erhöhen
 const ICON = {builder:"🔨", lab:"🧪", pets:"🐾"};
 // Clash-Icons für die Oberfläche (Fallback: Emoji)
 const UI = (k, cls = "ui") => D && D.icons && D.icons[k] ? `<img class="${cls}" src="icons/${D.icons[k]}" alt="">` : "";
@@ -235,6 +235,9 @@ function renderNow() {
   let freeLines = [];
   const cards = ["builder", "lab", "pets"].filter(q => D.capacity[q]).map(q => {
     const sl = slotsNow(q), busy = sl.filter(s => s.r && !s.goblin).length, free = sl.filter(s => !s.r);
+    const nothingLeft = !(D.stepCount && D.stepCount[q]) && !busy;
+    if (nothingLeft) return `<div class="card"><h3>${qi(q)} ${LABEL[q]}<span style="color:var(--ok)">alles fertig ✓</span></h3>
+      <div class="slot"><div class="sub" style="margin:0"><span>Gerade gibt es hier nichts mehr zu verbessern.</span></div></div></div>`;
     if (free.length) freeLines.push(`${free.length}× ${LABEL[q]}`);
     return `<div class="card"><h3>${qi(q)} ${LABEL[q]}<span>${busy}/${D.capacity[q]} beschäftigt</span></h3>${sl.map(s => slotHtml(q, s)).join("")}</div>`;
   });
@@ -516,6 +519,45 @@ function renderHelpers() {
   }).join("")}</div>`;
 }
 
+let planView = (() => { try { return localStorage.getItem("clash-planview") || "plan"; } catch (e) { return "plan"; } })();
+function setPlanView(v) {
+  planView = v; try { localStorage.setItem("clash-planview", v); } catch (e) {}
+  const a = $("#planbox"), b = $("#ovbox"); if (!a || !b) return;
+  a.style.display = v === "plan" ? "" : "none"; b.style.display = v === "ov" ? "" : "none";
+  document.querySelectorAll("#planseg button").forEach(x => { x.classList.toggle("on", x.dataset.v === v); x.onclick = () => { setPlanView(x.dataset.v); if (x.dataset.v === "plan") renderTimeline(); }; });
+}
+let ovAll = false, ovOpen = {};
+function renderOverview() {
+  const box = $("#ov"); if (!box) return;
+  const O = D.overview;
+  if (!O || !O.count) { box.innerHTML = `<div class="more">Keine Daten.</div>`; return; }
+  const row = r => {
+    const pct = r.max ? Math.round(r.level / r.max * 100) : 0, maxed = r.level >= r.max;
+    return `<div class="li" style="grid-template-columns:38px 1fr auto!important"><div>${ico(r)}</div>
+      <div><div class="sname">${esc(r.name)}${r.count > 1 ? ` <span class="mute">×${r.count}</span>` : ""}${r.running ? ` <span class="badge g">läuft → ${r.level + 1}</span>` : ""}${r.level === 0 ? ` <span class="badge">noch bauen</span>` : ""}</div>
+      <div class="bar" style="margin:5px 0 0"><i style="width:${Math.max(2, pct)}%;${maxed ? "background:linear-gradient(90deg,#3f9a47,var(--ok))" : ""}"></i></div></div>
+      <div class="lvl" style="text-align:right;white-space:nowrap;${maxed ? "color:var(--ok)" : ""}">${r.level}<span class="mute">/${r.max}</span>${maxed ? " ✓" : ""}</div></div>`;
+  };
+  box.innerHTML = `<div class="card"><div class="row" style="align-items:center"><div>
+      <div class="sname">${O.done} von ${O.count} maximal</div>
+      <div class="t mute" style="font-size:12px">Noch ${O.todo} Level bis alles auf Rathaus ${D.th} maximal ist (ohne Mauern)</div></div>
+      <div class="cd">${Math.round(O.done / O.count * 100)}%</div></div>
+      <div class="bar"><i style="width:${O.done / O.count * 100}%"></i></div></div>
+    <div class="seg" id="ovseg" style="margin:12px 0 4px"><button data-a="0" class="${ovAll ? "" : "on"}">Noch offen</button><button data-a="1" class="${ovAll ? "on" : ""}">Alle</button></div>
+    ${O.groups.map(g => {
+      const rs = g.rows.filter(r => ovAll || r.level < r.max);
+      const allDone = g.done === g.count;
+      const isOpen = ovOpen[g.key] !== undefined ? ovOpen[g.key] : !allDone;
+      return `<details class="ovg" data-k="${g.key}" ${isOpen ? "open" : ""} style="margin-top:12px">
+        <summary style="display:flex;justify-content:space-between;align-items:center;font-family:'Lilita One';font-weight:400;font-size:17px;color:var(--text)">
+          <span>${esc(g.label)}</span><span style="font-family:Nunito;font-size:12px;font-weight:800;color:${allDone ? "var(--ok)" : "var(--mute)"}">${g.done}/${g.count} maximal${allDone ? " ✓" : ` · noch ${g.todo} Level`}</span></summary>
+        <div class="list" style="margin-top:8px">${rs.map(row).join("") || `<div class="more">Alles maximal ✓</div>`}</div></details>`;
+    }).join("")}
+    <div class="detail">Maximum = höchstes Level, das dein Rathaus ${D.th} erlaubt. Gleiche Gebäude auf gleichem Level sind zusammengefasst.</div>`;
+  box.querySelectorAll("#ovseg button").forEach(b => b.onclick = () => { ovAll = b.dataset.a === "1"; renderOverview(); });
+  box.querySelectorAll("details.ovg").forEach(d => d.addEventListener("toggle", () => { ovOpen[d.dataset.k] = d.open; }));
+}
+
 let equipAll = false;
 const RAR = {Common: ["Gewöhnlich", "#9aa3ad"], Epic: ["Episch", "#b57cff"], Legendary: ["Legendär", "#ff9f2e"]};
 const ORE = [["shiny_ore", "ore_shiny", "Glänzendes Erz"], ["glowy_ore", "ore_glowy", "Leuchtendes Erz"], ["starry_ore", "ore_starry", "Sternenerz"]];
@@ -597,11 +639,15 @@ function render() {
   </div>
   <div class="pane" data-pane="buch"><div id="books"></div></div>
   <div class="pane" data-pane="schritte">
+    <div class="seg" id="planseg" style="margin-top:16px"><button data-v="plan">Zeitplan</button><button data-v="ov">Upgrades</button></div>
+    <div id="ovbox" style="display:none"><h2>${UI("1000015")} Upgrades</h2><div id="ov"></div></div>
+    <div id="planbox">
     <div class="tl-head"><h2>${UI("ui_clock")} Zeitleiste</h2><div class="seg" id="tlseg"><button data-d="7">7 Tage</button><button data-d="30">30 Tage</button></div></div>
     <div class="tl" id="tl"></div><div class="detail" id="detail">Tippe auf einen Balken für Details. Volle Balken laufen, gestrichelte sind geplant.</div>
     <h2>${UI("1000015")} Nächste Schritte</h2><div class="tabs" id="tabs"></div><div class="list" id="list"></div>
     <h2>${UI("1000010")} Mauern</h2><div id="walls"></div>
     <h2>${UI("ui_builder_potion")} Bis alles fertig ist</h2><div class="tot" id="tot"></div>
+    </div>
   </div>
   <div class="pane" data-pane="ausr"><h2>${UI("1000070")} Heldenausrüstung</h2><div id="equip"></div></div>
   <div class="pane" data-pane="tipps"><h2>${UI("res_gem")} Wofür lohnt sich …?</h2><div id="advice"></div></div>
@@ -610,7 +656,7 @@ function render() {
     b.classList.toggle("on", +b.dataset.d === tlDays);
     b.onclick = () => { tlDays = +b.dataset.d; $("#tlseg").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); renderTimeline(); };
   });
-  renderNow(); renderHelpers(); renderTimeline(); renderBooks(); renderList(); renderWalls(); renderTotals(); renderAdvice(); renderEquip(); tick();
+  renderNow(); renderHelpers(); renderTimeline(); renderBooks(); renderList(); renderWalls(); renderTotals(); renderAdvice(); renderEquip(); renderOverview(); setPlanView(planView); tick();
   const wc = $("#wallchip"); if (wc) wc.onclick = () => { showTab("schritte"); setTimeout(() => { const el = $("#walls"); if (el) $("#app").scrollTop = el.offsetTop - 70; }, 50); };
   $("#refresh").onclick = () => load(true);
   // Navigation unten

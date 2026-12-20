@@ -85,5 +85,23 @@ DE = {
 }
 
 
+# Offizielle deutsche Spielnamen (aus den Übersetzungen des Spiels, über ClashKing).
+# Sie haben Vorrang; die Liste oben bleibt als Ersatz und als Alias (z. B. in config.toml).
+import json as _json
+from pathlib import Path as _Path
+
+DE_MANUAL = dict(DE)
+try:
+    DE_OFFICIAL = _json.loads((_Path(__file__).with_name("names_de_official.json")).read_text("utf-8"))
+except Exception:  # noqa: BLE001
+    DE_OFFICIAL = {}
+DE = {**DE_MANUAL, **DE_OFFICIAL}
+
+
 def de_name(name: str) -> str:
     return DE.get(name, name)
+
+
+def aliases(name: str) -> set[str]:
+    """Alle Schreibweisen, unter denen ein Objekt gefunden werden soll (klein geschrieben)."""
+    return {n.lower() for n in (name, DE.get(name), DE_MANUAL.get(name)) if n}

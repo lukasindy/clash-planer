@@ -128,8 +128,9 @@ class GameData:
         except Exception:  # noqa: BLE001
             return
         by_name = {o["name"].lower(): o for o in self.by_id.values()}
-        from .names_de import DE
-        by_name.update({de.lower(): self.by_id_name(en) for en, de in DE.items() if self.by_id_name(en)})
+        from .names_de import DE, DE_MANUAL
+        for tbl in (DE_MANUAL, DE):
+            by_name.update({de.lower(): self.by_id_name(en) for en, de in tbl.items() if self.by_id_name(en)})
 
         def secs(v) -> int:
             if isinstance(v, (int, float)):

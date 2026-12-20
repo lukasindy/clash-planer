@@ -186,6 +186,10 @@ def run_check(v: Village, plan: Plan, cfg: Config, now: float, names: dict[int, 
     events = collect_events(v, cfg, now)
     new: dict[str, list] = {q: [e for e in evs if e[0] not in sent] for q, evs in events.items()}
     new = {q: evs for q, evs in new.items() if evs}
+    # Nichts mehr zu verbessern (z. B. alle Begleiter maximal) → kein „frei“, nur still als erledigt merken
+    for q in [q for q in new if not plan.for_queue(q)]:
+        for key, *_ in new.pop(q):
+            sent[key] = now
 
     lines: list[str] = []
     log: list[str] = []
@@ -225,8 +229,8 @@ def run_check(v: Village, plan: Plan, cfg: Config, now: float, names: dict[int, 
     elif not lines:
         # Erinnerung, falls etwas weiter untätig ist
         rh = float(nconf.get("reminder_hours", 0))
-        idle_now = [q for q in enabled_queues(cfg)
-                    if v.capacity(q) - sum(1 for i in v.active(q) if i.end > now) > 0]
+        idle_now = [q for q in enabled_queues(cfg) if plan.for_queue(q)
+                    and v.capacity(q) - sum(1 for i in v.active(q) if i.end > now) > 0]
         if rh > 0 and idle_now and now - state.get("last_reminder", 0) >= rh * 3600 and not cfg.asleep(now):
             title = "Clash: Erinnerung – " + " & ".join(QUEUE_LABEL[q] for q in idle_now) + " noch frei"
             lines = [REMINDER_LINE]

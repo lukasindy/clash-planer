@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 
 from .config import Config
 from .gamedata import GameData
-from .names_de import de_name
+from .names_de import aliases, de_name
 from .village import (BOB_HUT, BUILDERS_HUT, HERO_HALL, LABORATORY, PET_HOUSE, TOWN_HALL,
                       WALL, Instance, Village)
 
@@ -277,7 +277,7 @@ class Planner:
     def _match(self, pick: str, inst: Instance) -> bool:
         p = pick.strip().lower()
         name = self.gd.name(inst.data_id)
-        return bool(p) and p in (name.lower(), de_name(name).lower())
+        return bool(p) and p in aliases(name)
 
     def _pick_target(self, cands, picks: list[str]):
         """Erst deine Wünsche (in Reihenfolge), sonst das längste Upgrade."""

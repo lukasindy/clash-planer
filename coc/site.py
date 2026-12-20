@@ -268,6 +268,82 @@ def _equipment(raw_static: dict, v: Village) -> dict:
             "maxed": sum(1 for i in items if i.get("max") and i["level"] >= i["max"]), "count": len(items)}
 
 
+OV_GROUPS = [("Defense", "Verteidigung"), ("traps", "Fallen"), ("guardians", "Wächter"), ("Army", "Armee-Gebäude"),
+             ("Resource", "Rohstoffe"), ("Other", "Sonstige Gebäude"), ("heroes", "Helden"), ("pets", "Begleiter"),
+             ("Barracks", "Truppen"), ("Dark Barracks", "Dunkle Truppen"), ("Squad Barracks", "Squads"),
+             ("Workshop", "Belagerungsmaschinen"), ("spells", "Zauber"), ("lab", "Sonstige Forschung")]
+
+
+def _overview(gd: GameData, v: Village, now: float) -> dict:
+    """Alle Gebäude und Forschungen mit Level / Maximum beim aktuellen Rathaus."""
+    from .planner import NEVER_PLAN
+    from .village import WALL
+    th = v.th
+
+    def cap(obj):
+        lv = [l["level"] for l in obj.get("levels", []) if (l.get("required_townhall") or 0) <= th]
+        return max(lv) if lv else 0
+
+    def group(i, obj):
+        if i.section in ("heroes", "pets", "spells", "traps", "guardians"):
+            return i.section
+        if i.queue == "lab":
+            return obj.get("production_building") if obj.get("production_building") in \
+                ("Barracks", "Dark Barracks", "Squad Barracks", "Workshop") else "lab"
+        t = obj.get("type")
+        return t if t in ("Defense", "Army", "Resource") else "Other"
+
+    rows: dict = {}
+    have: dict = {}
+    for i in v.instances:
+        if i.queue not in ("builder", "lab", "pets") or i.data_id in NEVER_PLAN or i.data_id == WALL:
+            continue
+        obj = gd.get(i.data_id)
+        if not obj or obj.get("village", "home") != "home" or obj.get("super_troop") or obj.get("is_seasonal"):
+            continue
+        mx = cap(obj)
+        if not mx:
+            continue
+        have[i.data_id] = have.get(i.data_id, 0) + 1
+        running = bool(i.end and i.end > now)
+        key = (i.data_id, i.level, running)
+        r = rows.get(key)
+        if not r:
+            r = rows[key] = {"id": i.data_id, "name": de_name(obj["name"]), "g": group(i, obj),
+                             "level": i.level, "max": max(mx, i.level), "count": 0}
+            if running:
+                r["running"] = True
+                r["end"] = int(i.end)
+        r["count"] += 1
+    # noch nicht gebaute Gebäude, die das Rathaus schon erlaubt
+    for did, n in gd.allowed_ids(th).items():
+        # nur, was dieses Rathaus neu erlaubt (zusammengelegte Gebäude wie Kanone → Multi-… nicht)
+        missing = min(n - have.get(did, 0), n - gd.max_count(did, th - 1))
+        obj = gd.get(did)
+        if missing <= 0 or not obj or did in NEVER_PLAN or did == WALL or obj.get("village", "home") != "home":
+            continue
+        if not any(l.get("build_time") for l in obj.get("levels", [])):
+            continue
+        g = "traps" if did in {o["_id"] for o in _raw_static().get("traps", [])} else \
+            (obj.get("type") if obj.get("type") in ("Defense", "Army", "Resource") else "Other")
+        rows[(did, 0, False)] = {"id": did, "name": de_name(obj["name"]), "g": g, "level": 0,
+                                 "max": cap(obj), "count": missing}
+    out = []
+    for key, label in OV_GROUPS:
+        rs = sorted((r for r in rows.values() if r.get("g") == key),
+                    key=lambda r: (r["name"], -r["level"]))
+        if not rs:
+            continue
+        for r in rs:
+            r.pop("g", None)
+        todo = sum((r["max"] - r["level"]) * r["count"] for r in rs)
+        done = sum(r["count"] for r in rs if r["level"] >= r["max"])
+        out.append({"key": key, "label": label, "rows": rs, "todo": todo, "done": done,
+                    "count": sum(r["count"] for r in rs)})
+    return {"groups": out, "todo": sum(g["todo"] for g in out),
+            "done": sum(g["done"] for g in out), "count": sum(g["count"] for g in out)}
+
+
 def gd_name(raw_static: dict, data_id: int) -> str:
     for sec in ("buildings", "traps", "troops", "spells", "heroes", "pets", "guardians"):
         for o in raw_static.get(sec, []):
@@ -315,6 +391,7 @@ def site_data(gd: GameData, v: Village, plan: Plan, cfg: Config, now: float) -> 
         "walls": _walls(gd, v),
         "helpers": _helpers(_raw_static(), v, now),
         "equipment": _equipment(_raw_static(), v),
+        "overview": _overview(gd, v, now),
         "running": running,
         "steps": [_step(s) for s in sorted(plan.steps, key=lambda s: s.start)[:MAX_STEPS]],
         "stepCount": {q: len(plan.for_queue(q)) for q in QUEUES},
