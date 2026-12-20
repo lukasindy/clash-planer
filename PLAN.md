@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 20.12. 13:46 (vor 5h 12m)
-- **Plan erstellt:** So 20.12. 18:58
+- **Export vom:** So 20.12. 13:46 (vor 8h 1m)
+- **Plan erstellt:** So 20.12. 21:48
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,13 +11,13 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Schmied | 10 → 11 | So 20.12. 22:02 | 3h 3m |
-| Labor 🧑‍🔧 *(mit Helfer)* | Wurzelkriegerin | 4 → 5 | Di 22.12. 21:10 | 2T 2h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 8 → 9 | Mi 23.12. 17:00 | 2T 22h |
-| Bauarbeiter | Luftabwehr | 14 → 15 | Sa 26.12. 03:45 | 5T 8h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 07:25 | 5T 12h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 21:00 | 8T 2h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Di 29.12. 00:09 | 8T 5h |
+| Bauarbeiter | Schmied | 10 → 11 | So 20.12. 22:02 | 14m |
+| Labor 🧑‍🔧 *(mit Helfer)* | Wurzelkriegerin | 4 → 5 | Di 22.12. 21:10 | 1T 23h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 8 → 9 | Mi 23.12. 17:00 | 2T 19h |
+| Bauarbeiter | Luftabwehr | 14 → 15 | Sa 26.12. 03:45 | 5T 5h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 07:25 | 5T 9h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 21:00 | 7T 23h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Di 29.12. 00:09 | 8T 2h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
