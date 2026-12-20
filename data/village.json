@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1797574122,
+ "timestamp": 1797770768,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 82780
+   "helper_cooldown": 59217
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 82780
+   "helper_cooldown": 59217
   },
   {
    "data": 93000002,
@@ -44,7 +44,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 917525
+   "timer": 717279
   },
   {
    "data": 1000013,
@@ -54,17 +54,17 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 928874
+   "timer": 728628
   },
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 695821
+   "timer": 495575
   },
   {
    "data": 1000070,
    "lvl": 10,
-   "timer": 230010
+   "timer": 29764
   },
   {
    "data": 1000097,
@@ -125,14 +125,13 @@
   {
    "data": 1000106,
    "lvl": 8,
-   "timer": 643834,
-   "helper_timer": 3591,
+   "timer": 357259,
    "helper_recurrent": true
   },
   {
    "data": 1000012,
-   "lvl": 13,
-   "timer": 197891
+   "lvl": 14,
+   "timer": 482357
   },
   {
    "data": 1000000,
@@ -621,23 +620,15 @@
  "obstacles": [
   {
    "data": 8000000,
-   "cnt": 2
+   "cnt": 3
   },
   {
-   "data": 8000004,
-   "cnt": 2
-  },
-  {
-   "data": 8000006,
-   "cnt": 2
-  },
-  {
-   "data": 8000008,
+   "data": 8000007,
    "cnt": 1
   },
   {
    "data": 8000010,
-   "cnt": 3
+   "cnt": 1
   },
   {
    "data": 8000030,
@@ -749,7 +740,7 @@
   },
   {
    "data": 8000140,
-   "cnt": 3
+   "cnt": 4
   }
  ],
  "units": [
@@ -864,8 +855,7 @@
   {
    "data": 4000110,
    "lvl": 4,
-   "timer": 611856,
-   "helper_timer": 3580,
+   "timer": 285851,
    "helper_recurrent": true
   },
   {
@@ -1610,18 +1600,42 @@
  "obstacles2": [
   {
    "data": 8000041,
+   "cnt": 3
+  },
+  {
+   "data": 8000049,
    "cnt": 1
   },
   {
-   "data": 8000058,
+   "data": 8000056,
    "cnt": 1
+  },
+  {
+   "data": 8000057,
+   "cnt": 2
+  },
+  {
+   "data": 8000058,
+   "cnt": 3
   },
   {
    "data": 8000059,
    "cnt": 1
   },
   {
+   "data": 8000091,
+   "cnt": 4
+  },
+  {
+   "data": 8000098,
+   "cnt": 2
+  },
+  {
    "data": 8000100,
+   "cnt": 2
+  },
+  {
+   "data": 8000101,
    "cnt": 1
   }
  ],
