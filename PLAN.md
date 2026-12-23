@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Di 22.12. 11:06 (vor 0m)
-- **Plan erstellt:** Di 22.12. 11:06
+- **Export vom:** Di 22.12. 11:06 (vor 1T 5h)
+- **Plan erstellt:** Mi 23.12. 16:14
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,13 +11,13 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 8 → 9 | Mi 23.12. 17:00 | 1T 5h |
-| Bauarbeiter | Luftabwehr | 14 → 15 | Sa 26.12. 03:45 | 3T 16h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 07:25 | 3T 20h |
-| Bauarbeiter | Barbarenkönig | 101 → 102 | So 27.12. 07:12 | 4T 20h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 21:00 | 6T 9h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Di 29.12. 00:09 | 6T 13h |
-| Labor | Elektrotitanin | 5 → 6 | Fr 01.01. 00:45 | 9T 13h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 8 → 9 | Mi 23.12. 17:00 | 45m |
+| Bauarbeiter | Luftabwehr | 14 → 15 | Sa 26.12. 03:45 | 2T 11h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Sa 26.12. 07:25 | 2T 15h |
+| Bauarbeiter | Barbarenkönig | 101 → 102 | So 27.12. 07:12 | 3T 14h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 21:00 | 5T 4h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Di 29.12. 00:09 | 5T 7h |
+| Labor | Elektrotitanin | 5 → 6 | Fr 01.01. 00:45 | 8T 8h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
