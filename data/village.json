@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1797933977,
+ "timestamp": 1798139154,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 68745
+   "helper_cooldown": 36211
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 68745
+   "helper_cooldown": 36211
   },
   {
    "data": 93000002,
@@ -44,7 +44,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 554070
+   "timer": 313882
   },
   {
    "data": 1000013,
@@ -54,12 +54,12 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 565419
+   "timer": 325231
   },
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 332366
+   "timer": 92178
   },
   {
    "data": 1000097,
@@ -119,14 +119,14 @@
   },
   {
    "data": 1000106,
-   "lvl": 8,
-   "timer": 136450,
+   "lvl": 9,
+   "timer": 598291,
    "helper_recurrent": true
   },
   {
    "data": 1000012,
    "lvl": 14,
-   "timer": 319153
+   "timer": 78965
   },
   {
    "data": 1000000,
@@ -606,6 +606,10 @@
    "cnt": 1
   },
   {
+   "data": 18000241,
+   "cnt": 1
+  },
+  {
    "data": 18000242,
    "cnt": 1
   },
@@ -626,10 +630,6 @@
   {
    "data": 8000000,
    "cnt": 3
-  },
-  {
-   "data": 8000007,
-   "cnt": 2
   },
   {
    "data": 8000010,
@@ -741,7 +741,7 @@
   },
   {
    "data": 8000140,
-   "cnt": 4
+   "cnt": 5
   }
  ],
  "units": [
@@ -783,7 +783,9 @@
   },
   {
    "data": 4000009,
-   "lvl": 13
+   "lvl": 13,
+   "timer": 768463,
+   "extra": true
   },
   {
    "data": 4000010,
@@ -844,7 +846,8 @@
   {
    "data": 4000095,
    "lvl": 5,
-   "timer": 826759
+   "timer": 353161,
+   "helper_recurrent": true
   },
   {
    "data": 4000097,
@@ -856,8 +859,7 @@
   },
   {
    "data": 4000110,
-   "lvl": 5,
-   "helper_recurrent": true
+   "lvl": 5
   },
   {
    "data": 4000123,
@@ -906,6 +908,10 @@
   {
    "data": 4000202,
    "lvl": 1
+  },
+  {
+   "data": 4000203,
+   "lvl": 1
   }
  ],
  "siege_machines": [
@@ -950,7 +956,7 @@
   {
    "data": 28000000,
    "lvl": 101,
-   "timer": 417996
+   "timer": 177808
   },
   {
    "data": 28000001,
@@ -1712,6 +1718,6 @@
   126000004
  ],
  "boosts": {
-  "lab_boost": 6033
+  "builder_consumable": 1003
  }
 }

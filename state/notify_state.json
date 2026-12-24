@@ -1,26 +1,11 @@
 {
-  "assumed": [
-    {
-      "data_id": 28000001,
-      "end": 1798611669.8501534,
-      "from_lvl": 108,
-      "name": "Bogensch\u00fctzen-K\u00f6nigin",
-      "queue": "builder",
-      "section": "heroes",
-      "start": 1798058709.8501534,
-      "uid": 549
-    }
-  ],
+  "assumed": [],
   "books_used": "2026-12-01",
-  "export_ts": 1797933977.0,
+  "export_ts": 1798139154.0,
   "last_reminder": 0,
-  "recommended": [
-    "549:109"
-  ],
+  "recommended": [],
   "sent": {
-    "builder:end:1798041627:9": 1798058709.8501534,
-    "pets:free:0": 1797934005.8584232,
-    "soon:builder:1798041627:9": 1798038884.9508448
+    "pets:free:0": 1798139174.561073
   },
   "stale_warned": false
 }
