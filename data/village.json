@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1798139154,
+ "timestamp": 1798194499,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 36211
+   "helper_cooldown": 67325
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 36211
+   "helper_cooldown": 67325
   },
   {
    "data": 93000002,
@@ -44,7 +44,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 313882
+   "timer": 225066
   },
   {
    "data": 1000013,
@@ -54,12 +54,12 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 325231
+   "timer": 236415
   },
   {
-   "data": 1000012,
-   "lvl": 16,
-   "timer": 92178
+   "data": 1000084,
+   "lvl": 4,
+   "timer": 1000792
   },
   {
    "data": 1000097,
@@ -120,13 +120,13 @@
   {
    "data": 1000106,
    "lvl": 9,
-   "timer": 598291,
+   "timer": 480675,
    "helper_recurrent": true
   },
   {
    "data": 1000012,
-   "lvl": 14,
-   "timer": 78965
+   "lvl": 15,
+   "timer": 682309
   },
   {
    "data": 1000000,
@@ -170,13 +170,8 @@
   },
   {
    "data": 1000010,
-   "lvl": 1,
-   "cnt": 23
-  },
-  {
-   "data": 1000010,
-   "lvl": 2,
-   "cnt": 2
+   "lvl": 6,
+   "cnt": 25
   },
   {
    "data": 1000010,
@@ -196,7 +191,7 @@
   {
    "data": 1000012,
    "lvl": 17,
-   "cnt": 1
+   "cnt": 2
   },
   {
    "data": 1000013,
@@ -306,7 +301,7 @@
   {
    "data": 1000084,
    "lvl": 4,
-   "cnt": 2
+   "cnt": 1
   },
   {
    "data": 1000084,
@@ -628,14 +623,6 @@
  ],
  "obstacles": [
   {
-   "data": 8000000,
-   "cnt": 3
-  },
-  {
-   "data": 8000010,
-   "cnt": 2
-  },
-  {
    "data": 8000079,
    "cnt": 1
   },
@@ -741,7 +728,7 @@
   },
   {
    "data": 8000140,
-   "cnt": 5
+   "cnt": 3
   }
  ],
  "units": [
@@ -784,7 +771,7 @@
   {
    "data": 4000009,
    "lvl": 13,
-   "timer": 768463,
+   "timer": 703060,
    "extra": true
   },
   {
@@ -846,7 +833,7 @@
   {
    "data": 4000095,
    "lvl": 5,
-   "timer": 353161,
+   "timer": 244558,
    "helper_recurrent": true
   },
   {
@@ -956,7 +943,7 @@
   {
    "data": 28000000,
    "lvl": 101,
-   "timer": 177808
+   "timer": 88992
   },
   {
    "data": 28000001,
@@ -1605,48 +1592,7 @@
   }
  ],
  "decos2": [],
- "obstacles2": [
-  {
-   "data": 8000041,
-   "cnt": 3
-  },
-  {
-   "data": 8000049,
-   "cnt": 1
-  },
-  {
-   "data": 8000056,
-   "cnt": 1
-  },
-  {
-   "data": 8000057,
-   "cnt": 2
-  },
-  {
-   "data": 8000058,
-   "cnt": 3
-  },
-  {
-   "data": 8000059,
-   "cnt": 1
-  },
-  {
-   "data": 8000091,
-   "cnt": 4
-  },
-  {
-   "data": 8000098,
-   "cnt": 2
-  },
-  {
-   "data": 8000100,
-   "cnt": 2
-  },
-  {
-   "data": 8000101,
-   "cnt": 1
-  }
- ],
+ "obstacles2": [],
  "units2": [
   {
    "data": 4000031,
@@ -1718,6 +1664,7 @@
   126000004
  ],
  "boosts": {
-  "builder_consumable": 1003
+  "clocktower_cooldown": 78095,
+  "lab_consumable": 254
  }
 }

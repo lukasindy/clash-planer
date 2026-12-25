@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Do 24.12. 20:05 (vor 14h 24m)
-- **Plan erstellt:** Fr 25.12. 10:30
+- **Export vom:** Fr 25.12. 11:28 (vor 0m)
+- **Plan erstellt:** Fr 25.12. 11:28
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,45 +11,45 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Luftabwehr | 14 → 15 | Fr 25.12. 18:01 | 7h 31m |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 25.12. 21:42 | 11h 11m |
-| Bauarbeiter | Barbarenkönig | 101 → 102 | Sa 26.12. 21:29 | 1T 10h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Elektrotitanin | 5 → 6 | So 27.12. 10:11 | 1T 23h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 11:17 | 3T |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 14:26 | 3T 3h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 9 → 10 | Mi 30.12. 02:17 | 4T 15h |
-| Labor (Goblin) | P.E.K.K.A. | 13 → 14 | Sa 02.01. 17:33 | 8T 7h |
+| Bauarbeiter | Barbarenkönig | 101 → 102 | Sa 26.12. 12:11 | 1T |
+| Labor 🧑‍🔧 *(mit Helfer)* | Elektrotitanin | 5 → 6 | So 27.12. 07:24 | 1T 19h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 01:59 | 2T 14h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 05:08 | 2T 17h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 9 → 10 | Di 29.12. 16:59 | 4T 5h |
+| Bauarbeiter | Luftabwehr | 15 → 16 | Sa 02.01. 09:00 | 7T 21h |
+| Labor (Goblin) | P.E.K.K.A. | 13 → 14 | Sa 02.01. 14:45 | 8T 3h |
+| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mi 06.01. 01:28 | 11T 13h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | Fr 25.12. 18:01 | Multi-Bogenschützenturm *(B5)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mi 06.01. 08:25 |
-| 2 | Fr 25.12. 21:42 | Multi-Bogenschützenturm *(B3)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Mi 06.01. 12:06 |
-| 3 | Sa 26.12. 21:29 | Drescher *(B6)* | 1 → 2 | 4T | 10,4 Mio Elixier | Mi 30.12. 21:29 |
-| 4 | Mo 28.12. 11:17 | Querschläger-Kanone *(B1)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | Fr 08.01. 16:05 |
-| 5 | Mo 28.12. 14:26 | Querschläger-Kanone *(B2)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | Fr 08.01. 19:14 |
-| 6 | Mi 30.12. 07:00 | Squad-Kaserne *(B4)* | 10 → 11 | 10T 19h | 20,8 Mio Elixier | So 10.01. 02:12 |
-| 7 | Mi 30.12. 21:29 | Sprungfalle *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Mi 30.12. 23:05 |
-| 8 | Do 31.12. 07:00 | Sprungfalle *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Do 31.12. 09:24 |
-| 9 | Do 31.12. 09:24 | Sprungfalle *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Do 31.12. 12:36 |
-| 10 | Do 31.12. 12:36 | Sprungfalle *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Do 31.12. 17:24 |
-| 11 | Do 31.12. 17:24 | Sprungfalle *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Do 31.12. 23:48 |
-| 12 | Fr 01.01. 09:00 | Querschläger-Kanone *(B6)* | 4 → 5 📖 mit Buch | 0m | 25,2 Mio Gold | Fr 01.01. 09:00 |
-| 13 | Fr 01.01. 09:00 | Großer Wächter *(B6)* | 77 → 78 📖 mit Buch | 0m | 21,6 Mio Elixier | Fr 01.01. 09:00 |
-| 14 | Fr 01.01. 09:00 | Luftabwehr *(B6)* | 15 → 16 | 9T | 16,6 Mio Gold | So 10.01. 09:00 |
-| 15 | Mi 06.01. 08:25 | Pfeilkopf *(B5)* | 1 → 2 | 5T 22h | 15,3 Mio Elixier | Di 12.01. 07:13 |
-| 16 | Mi 06.01. 12:06 | X-Bogen *(B3)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Mo 18.01. 09:42 |
-| 17 | Fr 08.01. 16:05 | X-Bogen *(B1)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Di 19.01. 20:53 |
-| 18 | Fr 08.01. 19:14 | X-Bogen *(B2)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mi 20.01. 00:02 |
-| 19 | So 10.01. 07:00 | Squad-Kaserne *(B4)* | 11 → 12 | 12T 19h | 25,6 Mio Elixier | Sa 23.01. 02:12 |
-| 20 | So 10.01. 09:00 | Luftabwehr *(B6)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Do 21.01. 13:48 |
-| 21 | Di 12.01. 07:13 | X-Bogen *(B5)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Sa 23.01. 12:01 |
-| 22 | Mo 18.01. 09:42 | Pfeilkopf *(B3)* | 2 → 3 | 7T 4h | 17,6 Mio Elixier | Mo 25.01. 14:30 |
-| 23 | Di 19.01. 20:53 | Bogenschützen-Königin *(B1)* | 108 → 109 | 6T 9h | 368k Dunkles Elixier | Di 26.01. 06:29 |
-| 24 | Mi 20.01. 07:00 | Drachenfürst *(B2)* | 26 → 27 | 6T 9h | 404k Dunkles Elixier | Di 26.01. 16:36 |
-| 25 | Do 21.01. 13:48 | Großer Wächter *(B6)* | 78 → 79 | 6T 9h | 19,6 Mio Elixier | Mi 27.01. 23:24 |
-| … | | *noch 140 weitere Schritte* | | | | |
+| 1 | Sa 26.12. 12:11 | Pfeilkopf *(B6)* | 1 → 2 | 5T 14h | 14,4 Mio Elixier | Fr 01.01. 02:35 |
+| 2 | Mo 28.12. 07:00 | Multi-Bogenschützenturm *(B1)* | 4 → 5 | 11T 14h | 23,2 Mio Gold | Fr 08.01. 21:24 |
+| 3 | Mo 28.12. 07:00 | Querschläger-Kanone *(B2)* | 4 → 5 | 11T 4h | 22,4 Mio Gold | Fr 08.01. 11:48 |
+| 4 | Di 29.12. 16:59 | Squad-Kaserne *(B4)* | 10 → 11 | 10T 19h | 20,8 Mio Elixier | Sa 09.01. 12:11 |
+| 5 | Fr 01.01. 07:00 | Sprungfalle *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Fr 01.01. 08:36 |
+| 6 | Fr 01.01. 09:00 | Querschläger-Kanone *(B6)* | 4 → 5 📖 mit Buch | 0m | 25,2 Mio Gold | Fr 01.01. 09:00 |
+| 7 | Fr 01.01. 09:00 | Großer Wächter *(B6)* | 77 → 78 📖 mit Buch | 0m | 21,6 Mio Elixier | Fr 01.01. 09:00 |
+| 8 | Fr 01.01. 09:00 | Pfeilkopf *(B6)* | 2 → 3 | 8T 2h | 19,8 Mio Elixier | Sa 09.01. 11:24 |
+| 9 | Sa 02.01. 09:00 | Luftabwehr *(B5)* | 16 → 17 | 12T 14h | 25,6 Mio Gold | Do 14.01. 23:24 |
+| 10 | Mi 06.01. 07:00 | Querschläger-Kanone *(B3)* | 4 → 5 | 11T 21h | 23,8 Mio Gold | Mo 18.01. 04:36 |
+| 11 | Fr 08.01. 11:48 | X-Bogen *(B2)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Di 19.01. 16:36 |
+| 12 | Fr 08.01. 21:24 | X-Bogen *(B1)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mi 20.01. 02:12 |
+| 13 | Sa 09.01. 11:24 | X-Bogen *(B6)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mi 20.01. 16:12 |
+| 14 | Sa 09.01. 12:11 | Squad-Kaserne *(B4)* | 11 → 12 | 12T 19h | 25,6 Mio Elixier | Fr 22.01. 07:23 |
+| 15 | Fr 15.01. 07:00 | X-Bogen *(B5)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Di 26.01. 11:48 |
+| 16 | Mo 18.01. 07:00 | Bogenschützen-Königin *(B3)* | 108 → 109 | 6T 9h | 368k Dunkles Elixier | So 24.01. 16:36 |
+| 17 | Di 19.01. 16:36 | Pfeilkopf *(B2)* | 3 → 4 | 8T 19h | 20,8 Mio Elixier | Do 28.01. 11:48 |
+| 18 | Mi 20.01. 07:00 | Drachenfürst *(B1)* | 26 → 27 | 6T 9h | 404k Dunkles Elixier | Di 26.01. 16:36 |
+| 19 | Mi 20.01. 16:12 | Großer Wächter *(B6)* | 78 → 79 | 6T 9h | 19,6 Mio Elixier | Mi 27.01. 01:48 |
+| 20 | Fr 22.01. 07:23 | Lakaienprinz *(B4)* | 95 → 96 | 6T 9h | 400k Dunkles Elixier | Do 28.01. 16:59 |
+| 21 | So 24.01. 16:36 | Bogenschützen-Königin *(B3)* | 109 → 110 | 6T 9h | 372k Dunkles Elixier | So 31.01. 02:12 |
+| 22 | Di 26.01. 11:48 | Bauhütte *(B5)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Sa 06.02. 16:36 |
+| 23 | Di 26.01. 16:36 | Bauhütte *(B1)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Sa 06.02. 21:24 |
+| 24 | Mi 27.01. 07:00 | Drescher *(B6)* | 1 → 2 | 4T | 10,4 Mio Elixier | So 31.01. 07:00 |
+| 25 | Do 28.01. 11:48 | Pfeilkopf *(B2)* | 4 → 5 | 10T 9h | 22,4 Mio Elixier | So 07.02. 21:24 |
+| … | | *noch 138 weitere Schritte* | | | | |
 
 ## 🧪 Labor – nächste Schritte
 
@@ -86,18 +86,17 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 165 | Sa 31.07. 16:36 | 1,09 Mrd Gold, 738,1 Mio Elixier, 13,8 Mio Dunkles Elixier |
+| Bauarbeiter | 163 | Sa 31.07. 16:36 | 741,6 Mio Elixier, 1,05 Mrd Gold, 13,8 Mio Dunkles Elixier |
 | Labor | 86 | So 23.07. 16:36 | 879,5 Mio Elixier, 12,4 Mio Dunkles Elixier |
 | Begleiterhaus | 0 | – | – |
 
 ## 🧱 Mauern
 
-**19 von 350** auf Level 20 (Maximum) · noch **779** Level-Upgrades (= 779 Mauerringe) · zusammen **4,10 Mrd** Gold oder Elixier
+**19 von 350** auf Level 20 (Maximum) · noch **656** Level-Upgrades (= 656 Mauerringe) · zusammen **4,10 Mrd** Gold oder Elixier
 
 | Level | Anzahl | nächstes Level je Mauer | bis Max je Mauer |
 |---|---|---|---|
-| 1 | 23 | 1k | 41,5 Mio |
-| 2 | 2 | 5k | 41,5 Mio |
+| 6 | 25 | 50k | 41,4 Mio |
 | 19 | 306 | 10 Mio | 10 Mio |
 
 ---
