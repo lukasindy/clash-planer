@@ -140,7 +140,7 @@ spells = 1      # Buch der Zauber
 heroes = 1      # Buch der Helden
 # Deine Wünsche für den NÄCHSTEN Bücher-Tag (deutsch oder englisch, in Wunschreihenfolge).
 # Leer = automatisch das längste Upgrade. Erfüllte Wünsche werden danach automatisch entfernt.
-builder_picks = []     # z. B. ["Adlerartillerie"]
+builder_picks = ["Multi-Bogenschützenturm"]     # z. B. ["Adlerartillerie"]
 lab_picks = []     # z. B. ["Elektrodrache", "Ballon"]
 heroes_picks = []     # z. B. ["Bogenschützenkönigin"]
 
