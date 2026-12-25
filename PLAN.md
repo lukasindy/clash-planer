@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Do 24.12. 20:05 (vor 0m)
-- **Plan erstellt:** Do 24.12. 20:06
+- **Export vom:** Do 24.12. 20:05 (vor 14h 24m)
+- **Plan erstellt:** Fr 25.12. 10:30
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,14 +11,14 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Luftabwehr | 14 → 15 | Fr 25.12. 18:01 | 21h 55m |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 25.12. 21:42 | 1T 1h |
-| Bauarbeiter | Barbarenkönig | 101 → 102 | Sa 26.12. 21:29 | 2T 1h |
-| Labor 🧑‍🔧 *(mit Helfer)* | Elektrotitanin | 5 → 6 | So 27.12. 10:11 | 2T 14h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 11:17 | 3T 15h |
-| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 14:26 | 3T 18h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 9 → 10 | Mi 30.12. 02:17 | 5T 6h |
-| Labor (Goblin) | P.E.K.K.A. | 13 → 14 | Sa 02.01. 17:33 | 8T 21h |
+| Bauarbeiter | Luftabwehr | 14 → 15 | Fr 25.12. 18:01 | 7h 31m |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Fr 25.12. 21:42 | 11h 11m |
+| Bauarbeiter | Barbarenkönig | 101 → 102 | Sa 26.12. 21:29 | 1T 10h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Elektrotitanin | 5 → 6 | So 27.12. 10:11 | 1T 23h |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 11:17 | 3T |
+| Bauarbeiter | Luftabwehr | 16 → 17 | Mo 28.12. 14:26 | 3T 3h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 9 → 10 | Mi 30.12. 02:17 | 4T 15h |
+| Labor (Goblin) | P.E.K.K.A. | 13 → 14 | Sa 02.01. 17:33 | 8T 7h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
