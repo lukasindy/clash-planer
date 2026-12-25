@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1798194499,
+ "timestamp": 1798216790,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 67325
+   "helper_cooldown": 45088
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 67325
+   "helper_cooldown": 45088
   },
   {
    "data": 93000002,
@@ -44,7 +44,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 225066
+   "timer": 191975
   },
   {
    "data": 1000013,
@@ -54,12 +54,12 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 236415
+   "timer": 203324
   },
   {
    "data": 1000084,
    "lvl": 4,
-   "timer": 1000792
+   "timer": 967704
   },
   {
    "data": 1000097,
@@ -120,13 +120,13 @@
   {
    "data": 1000106,
    "lvl": 9,
-   "timer": 480675,
+   "timer": 447584,
    "helper_recurrent": true
   },
   {
    "data": 1000012,
    "lvl": 15,
-   "timer": 682309
+   "timer": 649218
   },
   {
    "data": 1000000,
@@ -619,9 +619,17 @@
   {
    "data": 18000248,
    "cnt": 1
+  },
+  {
+   "data": 18000257,
+   "cnt": 1
   }
  ],
  "obstacles": [
+  {
+   "data": 8000006,
+   "cnt": 1
+  },
   {
    "data": 8000079,
    "cnt": 1
@@ -771,7 +779,7 @@
   {
    "data": 4000009,
    "lvl": 13,
-   "timer": 703060,
+   "timer": 514313,
    "extra": true
   },
   {
@@ -833,7 +841,7 @@
   {
    "data": 4000095,
    "lvl": 5,
-   "timer": 244558,
+   "timer": 55811,
    "helper_recurrent": true
   },
   {
@@ -943,7 +951,7 @@
   {
    "data": 28000000,
    "lvl": 101,
-   "timer": 88992
+   "timer": 55901
   },
   {
    "data": 28000001,
@@ -1664,7 +1672,6 @@
   126000004
  ],
  "boosts": {
-  "clocktower_cooldown": 78095,
-  "lab_consumable": 254
+  "clocktower_cooldown": 55858
  }
 }
