@@ -1,16 +1,16 @@
 {
  "tag": "#L88VCPGG0",
- "timestamp": 1798216790,
+ "timestamp": 1798273346,
  "helpers": [
   {
    "data": 93000000,
    "lvl": 8,
-   "helper_cooldown": 45088
+   "helper_cooldown": 74929
   },
   {
    "data": 93000001,
    "lvl": 12,
-   "helper_cooldown": 45088
+   "helper_cooldown": 74929
   },
   {
    "data": 93000002,
@@ -44,7 +44,7 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 191975
+   "timer": 135419
   },
   {
    "data": 1000013,
@@ -54,12 +54,12 @@
   {
    "data": 1000012,
    "lvl": 16,
-   "timer": 203324
+   "timer": 146768
   },
   {
    "data": 1000084,
    "lvl": 4,
-   "timer": 967704
+   "timer": 911148
   },
   {
    "data": 1000097,
@@ -120,13 +120,13 @@
   {
    "data": 1000106,
    "lvl": 9,
-   "timer": 447584,
+   "timer": 362228,
    "helper_recurrent": true
   },
   {
    "data": 1000012,
    "lvl": 15,
-   "timer": 649218
+   "timer": 592662
   },
   {
    "data": 1000000,
@@ -631,6 +631,10 @@
    "cnt": 1
   },
   {
+   "data": 8000008,
+   "cnt": 1
+  },
+  {
    "data": 8000079,
    "cnt": 1
   },
@@ -681,6 +685,10 @@
   {
    "data": 8000113,
    "cnt": 1
+  },
+  {
+   "data": 8000114,
+   "cnt": 10
   },
   {
    "data": 8000115,
@@ -750,7 +758,10 @@
   },
   {
    "data": 4000002,
-   "lvl": 10
+   "lvl": 10,
+   "timer": 723303,
+   "helper_timer": 3578,
+   "helper_recurrent": true
   },
   {
    "data": 4000003,
@@ -779,7 +790,7 @@
   {
    "data": 4000009,
    "lvl": 13,
-   "timer": 514313,
+   "timer": 457757,
    "extra": true
   },
   {
@@ -840,9 +851,7 @@
   },
   {
    "data": 4000095,
-   "lvl": 5,
-   "timer": 55811,
-   "helper_recurrent": true
+   "lvl": 6
   },
   {
    "data": 4000097,
@@ -932,7 +941,7 @@
   },
   {
    "data": 4000091,
-   "lvl": 5
+   "lvl": 6
   },
   {
    "data": 4000092,
@@ -950,8 +959,8 @@
  "heroes": [
   {
    "data": 28000000,
-   "lvl": 101,
-   "timer": 55901
+   "lvl": 102,
+   "timer": 550703
   },
   {
    "data": 28000001,
@@ -1671,7 +1680,5 @@
   126000003,
   126000004
  ],
- "boosts": {
-  "clocktower_cooldown": 55858
- }
+ "boosts": {}
 }
