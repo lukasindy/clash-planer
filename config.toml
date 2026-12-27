@@ -140,9 +140,9 @@ spells = 1      # Buch der Zauber
 heroes = 1      # Buch der Helden
 # Deine Wünsche für den NÄCHSTEN Bücher-Tag (deutsch oder englisch, in Wunschreihenfolge).
 # Leer = automatisch das längste Upgrade. Erfüllte Wünsche werden danach automatisch entfernt.
-builder_picks = ["Multi-Bogenschützenturm"]     # z. B. ["Adlerartillerie"]
+builder_picks = ["Querschläger-Kanone"]     # z. B. ["Adlerartillerie"]
 lab_picks = []     # z. B. ["Elektrodrache", "Ballon"]
-heroes_picks = []     # z. B. ["Bogenschützenkönigin"]
+heroes_picks = ["Bogenschützen-Königin"]     # z. B. ["Bogenschützenkönigin"]
 
 # Hämmer, die du gerade hast. Sie werden am nächsten Bücher-Tag eingeplant und danach
 # automatisch abgezogen. Ziel optional (sonst das längste/teuerste Upgrade, Hämmer sind gratis).

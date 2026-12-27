@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 27.12. 19:35 (vor 0m)
-- **Plan erstellt:** So 27.12. 19:36
+- **Export vom:** So 27.12. 19:35 (vor 2m)
+- **Plan erstellt:** So 27.12. 19:38
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -26,7 +26,7 @@
 |---|---|---|---|---|---|---|
 | 1 | Di 29.12. 07:00 | Squad-Kaserne *(B4)* | 10 → 11 | 10T 19h | 20,8 Mio Elixier | Sa 09.01. 02:12 |
 | 2 | Fr 01.01. 09:00 | Squad-Kaserne *(B4)* | 10 → 11 📖 mit Buch | 0m | – | Fr 01.01. 09:00 |
-| 3 | Fr 01.01. 09:00 | Drachenfürst *(B4)* | 26 → 27 📖 mit Buch | 0m | 454k Dunkles Elixier | Fr 01.01. 09:00 |
+| 3 | Fr 01.01. 09:00 | Bogenschützen-Königin *(B4)* | 109 → 110 📖 mit Buch | 0m | 418k Dunkles Elixier | Fr 01.01. 09:00 |
 | 4 | Fr 01.01. 09:00 | Squad-Kaserne *(B4)* | 11 → 12 | 14T 9h | 28,8 Mio Elixier | Fr 15.01. 18:36 |
 | 5 | Fr 01.01. 09:20 | Pfeilkopf *(B6)* | 1 → 2 | 6T 7h | 16,2 Mio Elixier | Do 07.01. 16:32 |
 | 6 | Fr 01.01. 20:59 | Luftabwehr *(B5)* | 16 → 17 | 12T 14h | 25,6 Mio Gold | Do 14.01. 11:23 |
@@ -35,14 +35,14 @@
 | 9 | Do 07.01. 19:59 | X-Bogen *(B1)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Di 19.01. 00:47 |
 | 10 | Do 07.01. 21:09 | X-Bogen *(B2)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Di 19.01. 01:57 |
 | 11 | Do 14.01. 11:23 | X-Bogen *(B5)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mo 25.01. 16:11 |
-| 12 | Fr 15.01. 18:36 | Bogenschützen-Königin *(B4)* | 109 → 110 | 6T 9h | 372k Dunkles Elixier | Fr 22.01. 04:12 |
+| 12 | Fr 15.01. 18:36 | Bogenschützen-Königin *(B4)* | 110 → 111 | 6T 9h | 400k Dunkles Elixier | Fr 22.01. 04:12 |
 | 13 | So 17.01. 11:04 | Pfeilkopf *(B3)* | 2 → 3 | 7T 4h | 17,6 Mio Elixier | So 24.01. 15:52 |
-| 14 | Mo 18.01. 21:20 | Drachenfürst *(B6)* | 27 → 28 | 6T 9h | 408k Dunkles Elixier | Mo 25.01. 06:56 |
+| 14 | Mo 18.01. 21:20 | Drachenfürst *(B6)* | 26 → 27 | 6T 9h | 404k Dunkles Elixier | Mo 25.01. 06:56 |
 | 15 | Di 19.01. 07:00 | Großer Wächter *(B1)* | 78 → 79 | 6T 9h | 19,6 Mio Elixier | Mo 25.01. 16:36 |
 | 16 | Di 19.01. 07:00 | Lakaienprinz *(B2)* | 95 → 96 | 6T 9h | 400k Dunkles Elixier | Mo 25.01. 16:36 |
-| 17 | Fr 22.01. 07:00 | Bogenschützen-Königin *(B4)* | 110 → 111 | 6T 9h | 400k Dunkles Elixier | Do 28.01. 16:36 |
+| 17 | Fr 22.01. 07:00 | Bogenschützen-Königin *(B4)* | 111 → 112 | 6T 9h | 404k Dunkles Elixier | Do 28.01. 16:36 |
 | 18 | So 24.01. 15:52 | Pfeilkopf *(B3)* | 3 → 4 | 8T 19h | 20,8 Mio Elixier | Di 02.02. 11:04 |
-| 19 | Mo 25.01. 07:00 | Drachenfürst *(B6)* | 28 → 29 | 6T 9h | 412k Dunkles Elixier | So 31.01. 16:36 |
+| 19 | Mo 25.01. 07:00 | Drachenfürst *(B6)* | 27 → 28 | 6T 9h | 408k Dunkles Elixier | So 31.01. 16:36 |
 | 20 | Mo 25.01. 16:11 | Bauhütte *(B5)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 20:59 |
 | 21 | Mo 25.01. 16:36 | Bauhütte *(B1)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 21:24 |
 | 22 | Mo 25.01. 16:36 | Bauhütte *(B2)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 21:24 |
@@ -86,7 +86,7 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 158 | So 25.07. 02:12 | 722,5 Mio Elixier, 13,2 Mio Dunkles Elixier, 978,5 Mio Gold |
+| Bauarbeiter | 158 | So 25.07. 02:12 | 723,7 Mio Elixier, 13,2 Mio Dunkles Elixier, 976,8 Mio Gold |
 | Labor | 82 | Fr 23.06. 16:36 | 785,4 Mio Elixier, 12,4 Mio Dunkles Elixier |
 | Begleiterhaus | 0 | – | – |
 
