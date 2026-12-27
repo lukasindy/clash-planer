@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** So 27.12. 19:35 (vor 2m)
-- **Plan erstellt:** So 27.12. 19:38
+- **Export vom:** So 27.12. 19:35 (vor 8m)
+- **Plan erstellt:** So 27.12. 19:44
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
