@@ -1,11 +1,11 @@
 {
   "assumed": [],
   "books_used": "2026-12-01",
-  "export_ts": 1798458802.0,
+  "export_ts": 1798474396.0,
   "last_reminder": 0,
   "recommended": [],
   "sent": {
-    "pets:free:0": 1798458839.6988564
+    "pets:free:0": 1798474420.264925
   },
   "stale_warned": false
 }
