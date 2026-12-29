@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Mo 28.12. 17:13 (vor 0m)
-- **Plan erstellt:** Mo 28.12. 17:13
+- **Export vom:** Di 29.12. 15:25 (vor 0m)
+- **Plan erstellt:** Di 29.12. 15:25
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,14 +11,14 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Barbarenkönig | 102 → 103 | Do 31.12. 15:20 | 2T 22h |
-| Bauarbeiter | Luftabwehr | 15 → 16 | Fr 01.01. 02:59 | 3T 9h |
-| Labor (Goblin) | Tunnelgräber | 12 → 13 | Mo 04.01. 15:35 | 6T 22h |
-| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 19:27 | 7T 2h |
-| Labor | Yeti | 8 → 9 | Mi 06.01. 16:52 | 8T 23h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 01:59 | 9T 8h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 03:09 | 9T 9h |
-| Bauarbeiter | Squad-Kaserne | 10 → 11 | Fr 08.01. 12:13 | 10T 18h |
+| Bauarbeiter | Barbarenkönig | 102 → 103 | Do 31.12. 15:20 | 1T 23h |
+| Bauarbeiter | Luftabwehr | 15 → 16 | Fr 01.01. 02:59 | 2T 11h |
+| Labor (Goblin) | Tunnelgräber | 12 → 13 | Fr 01.01. 18:34 | 3T 3h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Yeti | 8 → 9 | Fr 01.01. 19:52 | 3T 4h |
+| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 19:27 | 6T 4h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 10 → 11 | Di 05.01. 20:13 | 7T 4h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 01:59 | 8T 10h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 03:09 | 8T 11h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
@@ -33,17 +33,17 @@
 | 7 | Fr 01.01. 09:00 | Bogenschützen-Königin *(B6)* | 109 → 110 📖 mit Buch | 0m | 418k Dunkles Elixier | Fr 01.01. 09:00 |
 | 8 | Fr 01.01. 09:00 | Pfeilkopf *(B6)* | 1 → 2 | 6T 7h | 16,2 Mio Elixier | Do 07.01. 16:12 |
 | 9 | Mo 04.01. 19:27 | X-Bogen *(B3)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Sa 16.01. 17:03 |
-| 10 | Do 07.01. 07:00 | X-Bogen *(B1)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Di 19.01. 04:36 |
-| 11 | Do 07.01. 07:00 | X-Bogen *(B2)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Di 19.01. 04:36 |
-| 12 | Do 07.01. 16:12 | X-Bogen *(B6)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mo 18.01. 21:00 |
-| 13 | Fr 08.01. 12:13 | Squad-Kaserne *(B4)* | 11 → 12 | 12T 19h | 25,6 Mio Elixier | Do 21.01. 07:25 |
+| 10 | Di 05.01. 20:13 | Squad-Kaserne *(B4)* | 11 → 12 | 13T 14h | 27,2 Mio Elixier | Di 19.01. 10:37 |
+| 11 | Do 07.01. 07:00 | X-Bogen *(B1)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Di 19.01. 04:36 |
+| 12 | Do 07.01. 07:00 | X-Bogen *(B2)* | 13 → 14 | 11T 21h | 23,8 Mio Gold | Di 19.01. 04:36 |
+| 13 | Do 07.01. 16:12 | X-Bogen *(B6)* | 13 → 14 | 11T 4h | 22,4 Mio Gold | Mo 18.01. 21:00 |
 | 14 | Di 12.01. 11:48 | Pfeilkopf *(B5)* | 2 → 3 | 7T 4h | 17,6 Mio Elixier | Di 19.01. 16:36 |
 | 15 | Sa 16.01. 17:03 | Bogenschützen-Königin *(B3)* | 110 → 111 | 6T 9h | 400k Dunkles Elixier | Sa 23.01. 02:39 |
 | 16 | Mo 18.01. 21:00 | Drachenfürst *(B6)* | 26 → 27 | 6T 9h | 404k Dunkles Elixier | Mo 25.01. 06:36 |
 | 17 | Di 19.01. 07:00 | Großer Wächter *(B1)* | 78 → 79 | 6T 9h | 19,6 Mio Elixier | Mo 25.01. 16:36 |
 | 18 | Di 19.01. 07:00 | Lakaienprinz *(B2)* | 95 → 96 | 6T 9h | 400k Dunkles Elixier | Mo 25.01. 16:36 |
-| 19 | Di 19.01. 16:36 | Pfeilkopf *(B5)* | 3 → 4 | 8T 19h | 20,8 Mio Elixier | Do 28.01. 11:48 |
-| 20 | Do 21.01. 07:25 | Bauhütte *(B4)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Mo 01.02. 12:13 |
+| 19 | Di 19.01. 10:37 | Bauhütte *(B4)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Sa 30.01. 15:25 |
+| 20 | Di 19.01. 16:36 | Pfeilkopf *(B5)* | 3 → 4 | 8T 19h | 20,8 Mio Elixier | Do 28.01. 11:48 |
 | 21 | Sa 23.01. 07:00 | Bogenschützen-Königin *(B3)* | 111 → 112 | 6T 9h | 404k Dunkles Elixier | Fr 29.01. 16:36 |
 | 22 | Mo 25.01. 07:00 | Drachenfürst *(B6)* | 27 → 28 | 6T 9h | 408k Dunkles Elixier | So 31.01. 16:36 |
 | 23 | Mo 25.01. 16:36 | Bauhütte *(B1)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 21:24 |
@@ -86,7 +86,7 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 156 | So 25.07. 02:12 | 987,7 Mio Gold, 13,2 Mio Dunkles Elixier, 693,9 Mio Elixier |
+| Bauarbeiter | 156 | So 25.07. 02:12 | 986,7 Mio Gold, 13,2 Mio Dunkles Elixier, 701,1 Mio Elixier |
 | Labor | 84 | So 23.07. 16:36 | 817 Mio Elixier, 12,4 Mio Dunkles Elixier |
 | Begleiterhaus | 0 | – | – |
 
