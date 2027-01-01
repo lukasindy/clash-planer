@@ -1,26 +1,56 @@
 {
   "assumed": [
     {
-      "data_id": 12000001,
-      "end": 1798786073.9727414,
-      "from_lvl": 2,
-      "name": "Sprungfalle",
+      "data_id": 1000085,
+      "end": 1798799295.9342835,
+      "from_lvl": 4,
+      "name": "Querschl\u00e4ger-Kanone",
       "queue": "builder",
-      "section": "traps",
-      "start": 1798780313.9727414,
-      "uid": 458
+      "section": "buildings",
+      "start": 1798799295.9342835,
+      "uid": 7
+    },
+    {
+      "data_id": 26000001,
+      "end": 1798799295.9342835,
+      "from_lvl": 11,
+      "name": "Heilungszauber",
+      "queue": "lab",
+      "section": "spells",
+      "start": 1798799295.9342835,
+      "uid": 557
+    },
+    {
+      "data_id": 4000203,
+      "end": 1798799295.9342835,
+      "from_lvl": 2,
+      "name": "Heilerinnen-Squad",
+      "queue": "lab",
+      "section": "units",
+      "start": 1798799295.9342835,
+      "uid": 539
+    },
+    {
+      "data_id": 28000001,
+      "end": 1798799295.9342835,
+      "from_lvl": 110,
+      "name": "Bogensch\u00fctzen-K\u00f6nigin",
+      "queue": "builder",
+      "section": "heroes",
+      "start": 1798799295.9342835,
+      "uid": 551
     }
   ],
-  "books_used": "2026-12-01",
-  "export_ts": 1798727629.0,
+  "books_used": "2027-01-01",
+  "export_ts": 1798799273.0,
   "last_reminder": 0,
-  "recommended": [
-    "458:3"
-  ],
+  "recommended": [],
   "sent": {
-    "builder:end:1798765187:10": 1798780313.9727414,
-    "pets:free:0": 1798727655.9188755,
-    "soon:lab:1798782572:518": 1798780313.9727414
+    "builder:end:1798799295:551": 1798799295.9342835,
+    "builder:end:1798799295:7": 1798799295.9342835,
+    "lab:end:1798799295:539": 1798799295.9342835,
+    "lab:end:1798799295:557": 1798799295.9342835,
+    "pets:free:0": 1798799295.9342835
   },
   "stale_warned": false
 }
