@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Do 31.12. 15:33 (vor 0m)
-- **Plan erstellt:** Do 31.12. 15:34
+- **Export vom:** Do 31.12. 15:33 (vor 14h 38m)
+- **Plan erstellt:** Fr 01.01. 06:11
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,20 +11,21 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Labor (Goblin) | Tunnelgräber | 12 → 13 | Do 31.12. 19:34 | 3h 59m |
-| Bauarbeiter | Luftabwehr | 15 → 16 | Fr 01.01. 01:59 | 10h 25m |
-| Labor 🧑‍🔧 *(mit Helfer)* | Yeti | 8 → 9 | Fr 01.01. 06:49 | 15h 15m |
-| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 18:27 | 4T 2h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 10 → 11 | Di 05.01. 19:13 | 5T 3h |
-| Bauarbeiter | Barbarenkönig | 103 → 104 | Do 07.01. 00:33 | 6T 8h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 00:59 | 6T 9h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 02:09 | 6T 10h |
+| Labor 🧑‍🔧 *(mit Helfer)* | Yeti | 8 → 9 | Fr 01.01. 06:49 | 37m |
+| Bauarbeiter *(angenommen)* | Sprungfalle | 2 → 3 | Fr 01.01. 07:47 | 1h 35m |
+| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 18:27 | 3T 12h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 10 → 11 | Di 05.01. 19:13 | 4T 13h |
+| Bauarbeiter | Barbarenkönig | 103 → 104 | Do 07.01. 00:33 | 5T 18h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 00:59 | 5T 18h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 02:09 | 5T 19h |
+
+*angenommen* = so wie empfohlen gestartet (Plan-folgen-Modus). Anders gebaut? Einfach einen neuen Export schicken.
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | Fr 01.01. 07:00 | Luftabwehr *(B5)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Di 12.01. 11:48 |
+| 1 | Fr 01.01. 07:47 | Luftabwehr *(B5)* | 16 → 17 | 11T 4h | 22,8 Mio Gold | Di 12.01. 12:35 |
 | 2 | Fr 01.01. 09:00 | Luftabwehr *(B5)* | 16 → 17 📖 mit Buch | 0m | – | Fr 01.01. 09:00 |
 | 3 | Fr 01.01. 09:00 | Bogenschützen-Königin *(B5)* | 109 → 110 📖 mit Buch | 0m | 418k Dunkles Elixier | Fr 01.01. 09:00 |
 | 4 | Fr 01.01. 09:00 | Pfeilkopf *(B5)* | 1 → 2 | 6T 7h | 16,2 Mio Elixier | Do 07.01. 16:12 |
@@ -45,11 +46,11 @@
 | 19 | Mo 25.01. 16:36 | Drescher *(B6)* | 1 → 2 | 4T | 10,4 Mio Elixier | Fr 29.01. 16:36 |
 | 20 | Mo 25.01. 16:36 | Bauhütte *(B1)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 21:24 |
 | 21 | Mo 25.01. 16:36 | Bauhütte *(B2)* | 8 → 9 | 11T 4h | 20,8 Mio Gold | Fr 05.02. 21:24 |
-| 22 | Fr 29.01. 16:36 | Sprungfalle *(B6)* | 2 → 3 | 1h 36m | 192k Gold | Fr 29.01. 18:12 |
-| 23 | Fr 29.01. 18:12 | Sprungfalle *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Fr 29.01. 20:36 |
-| 24 | Fr 29.01. 20:36 | Sprungfalle *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Fr 29.01. 23:48 |
-| 25 | Sa 30.01. 07:00 | Sprungfalle *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Sa 30.01. 11:48 |
-| … | | *noch 131 weitere Schritte* | | | | |
+| 22 | Fr 29.01. 16:36 | Sprungfalle *(B6)* | 3 → 4 | 2h 24m | 280k Gold | Fr 29.01. 19:00 |
+| 23 | Fr 29.01. 19:00 | Sprungfalle *(B6)* | 4 → 5 | 3h 12m | 640k Gold | Fr 29.01. 22:12 |
+| 24 | Fr 29.01. 22:12 | Sprungfalle *(B6)* | 5 → 6 | 4h 48m | 800k Gold | Sa 30.01. 03:00 |
+| 25 | Sa 30.01. 07:00 | Sprungfalle *(B6)* | 6 → 7 | 6h 24m | 1,4 Mio Gold | Sa 30.01. 13:24 |
+| … | | *noch 130 weitere Schritte* | | | | |
 
 ## 🧪 Labor – nächste Schritte
 
@@ -86,7 +87,7 @@
 
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
-| Bauarbeiter | 156 | So 18.07. 16:36 | 980,2 Mio Gold, 12,9 Mio Dunkles Elixier, 702,6 Mio Elixier |
+| Bauarbeiter | 155 | So 18.07. 16:36 | 980 Mio Gold, 12,9 Mio Dunkles Elixier, 702,6 Mio Elixier |
 | Labor | 83 | Do 13.07. 02:48 | 813,6 Mio Elixier, 12,5 Mio Dunkles Elixier |
 | Begleiterhaus | 0 | – | – |
 

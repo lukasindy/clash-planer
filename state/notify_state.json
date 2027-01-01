@@ -1,11 +1,26 @@
 {
-  "assumed": [],
+  "assumed": [
+    {
+      "data_id": 12000001,
+      "end": 1798786073.9727414,
+      "from_lvl": 2,
+      "name": "Sprungfalle",
+      "queue": "builder",
+      "section": "traps",
+      "start": 1798780313.9727414,
+      "uid": 458
+    }
+  ],
   "books_used": "2026-12-01",
   "export_ts": 1798727629.0,
   "last_reminder": 0,
-  "recommended": [],
+  "recommended": [
+    "458:3"
+  ],
   "sent": {
-    "pets:free:0": 1798727655.9188755
+    "builder:end:1798765187:10": 1798780313.9727414,
+    "pets:free:0": 1798727655.9188755,
+    "soon:lab:1798782572:518": 1798780313.9727414
   },
   "stale_warned": false
 }
