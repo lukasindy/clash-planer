@@ -2,8 +2,8 @@
 
 - **Spieler:** `#L88VCPGG0`
 - **Rathaus:** 19 · **Bauarbeiter:** 6 · **Labor:** 17 · **Begleiterhaus:** 12 · **Heldenhalle:** 13
-- **Export vom:** Fr 01.01. 11:30 (vor 0m)
-- **Plan erstellt:** Fr 01.01. 11:30
+- **Export vom:** Fr 01.01. 22:14 (vor 0m)
+- **Plan erstellt:** Fr 01.01. 22:15
 
 > ⚠️ **Begleiterhaus: 1 frei!** Jetzt etwas starten.
 
@@ -11,14 +11,14 @@
 
 | Warteschlange | Was | Level | fertig am | Restzeit |
 |---|---|---|---|---|
-| Bauarbeiter | Elixiersammler | 17 → 18 | Mo 04.01. 01:49 | 2T 14h |
-| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 18:27 | 3T 6h |
-| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 10 → 11 | Di 05.01. 19:13 | 4T 7h |
-| Bauarbeiter | Barbarenkönig | 103 → 104 | Do 07.01. 00:33 | 5T 13h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 00:59 | 5T 13h |
-| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 02:09 | 5T 14h |
-| Labor (Goblin) 🧑‍🔧 *(mit Helfer)* | T.I.T.A.N.I.N.-Squad | 1 → 2 | Do 07.01. 07:37 | 5T 20h |
-| Labor | Heilungszauber | 11 → 12 | So 10.01. 21:27 | 9T 9h |
+| Bauarbeiter | Elixiersammler | 17 → 18 | Mo 04.01. 01:49 | 2T 3h |
+| Bauarbeiter | Multi-Bogenschützenturm | 4 → 5 | Mo 04.01. 18:27 | 2T 20h |
+| Bauarbeiter 🧑‍🔧 *(mit Helfer)* | Squad-Kaserne | 10 → 11 | Di 05.01. 19:13 | 3T 20h |
+| Bauarbeiter | Barbarenkönig | 103 → 104 | Do 07.01. 00:33 | 5T 2h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 00:59 | 5T 2h |
+| Bauarbeiter | Querschläger-Kanone | 4 → 5 | Do 07.01. 02:09 | 5T 3h |
+| Labor (Goblin) 🧑‍🔧 *(mit Helfer)* | T.I.T.A.N.I.N.-Squad | 1 → 2 | Do 07.01. 07:25 | 5T 9h |
+| Labor | Heilungszauber | 11 → 12 | So 10.01. 18:27 | 8T 20h |
 
 ## 🔨 Bauarbeiter – nächste Schritte
 
@@ -55,31 +55,31 @@
 
 | # | Start | Was | Level | Dauer | Kosten | fertig |
 |---|---|---|---|---|---|---|
-| 1 | So 10.01. 21:27 | Fledermaus-Zauber | 5 → 6 | 5T 14h | 112k Dunkles Elixier | Sa 16.01. 11:51 |
-| 2 | Sa 16.01. 11:51 | Golem | 13 → 14 | 5T 4h | 128k Dunkles Elixier | Do 21.01. 16:39 |
-| 3 | Do 21.01. 16:39 | Schweinereiter | 13 → 14 | 5T 4h | 124k Dunkles Elixier | Di 26.01. 21:27 |
-| 4 | Mo 01.02. 09:00 | Heilerinnen-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Mo 01.02. 09:00 |
-| 5 | Mo 01.02. 09:00 | Heilungszauber | 12 → 13 📖 mit Buch | 0m | 26,6 Mio Elixier | Mo 01.02. 09:00 |
-| 6 | Mo 01.02. 09:00 | Bowler | 6 → 7 | 6T 7h | 130k Dunkles Elixier | So 07.02. 16:12 |
-| 7 | So 07.02. 16:12 | Fledermaus-Zauber | 6 → 7 | 5T 19h | 152k Dunkles Elixier | Sa 13.02. 11:24 |
-| 8 | Sa 13.02. 11:24 | Bowler | 7 → 8 | 6T | 140k Dunkles Elixier | Fr 19.02. 11:24 |
-| 9 | Fr 19.02. 11:24 | Bowler | 8 → 9 | 6T 9h | 164k Dunkles Elixier | Do 25.02. 21:00 |
-| 10 | Mo 01.03. 09:00 | T.I.T.A.N.I.N.-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Mo 01.03. 09:00 |
-| 11 | Mo 01.03. 09:00 | Heroischer Zauber | 1 → 2 📖 mit Buch | 0m | 18,9 Mio Elixier | Mo 01.03. 09:00 |
-| 12 | Mo 01.03. 09:00 | Erdbebenzauber | 5 → 6 | 6T 7h | 99k Dunkles Elixier | So 07.03. 16:12 |
-| 13 | So 07.03. 16:12 | Erdbebenzauber | 6 → 7 | 6T 19h | 160k Dunkles Elixier | So 14.03. 11:24 |
-| 14 | So 14.03. 11:24 | Bowler | 9 → 10 | 7T 4h | 196k Dunkles Elixier | So 21.03. 16:12 |
-| 15 | So 21.03. 16:12 | Kopfjägerin | 3 → 4 | 8T | 220k Dunkles Elixier | Mo 29.03. 17:12 |
-| 16 | Do 01.04. 10:00 | Ballon-Squad | 1 → 2 📖 mit Buch | 0m | 25,6 Mio Elixier | Do 01.04. 10:00 |
-| 17 | Do 01.04. 10:00 | Heroischer Zauber | 2 → 3 📖 mit Buch | 0m | 22,9 Mio Elixier | Do 01.04. 10:00 |
-| 18 | Do 01.04. 10:00 | Eisgolem | 6 → 7 | 6T 7h | 117k Dunkles Elixier | Mi 07.04. 17:12 |
-| 19 | Mi 07.04. 17:12 | Giftzauber | 8 → 9 | 5T 14h | 108k Dunkles Elixier | Di 13.04. 07:36 |
-| 20 | Di 13.04. 07:36 | Eisgolem | 7 → 8 | 6T | 136k Dunkles Elixier | Mo 19.04. 07:36 |
-| 21 | Mo 19.04. 07:36 | Fledermaus-Zauber | 7 → 8 | 7T 9h | 196k Dunkles Elixier | Mo 26.04. 17:12 |
-| 22 | Sa 01.05. 10:00 | Ballon-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Sa 01.05. 10:00 |
-| 23 | Sa 01.05. 10:00 | Heroischer Zauber | 3 → 4 📖 mit Buch | 0m | 28,8 Mio Elixier | Sa 01.05. 10:00 |
-| 24 | Sa 01.05. 10:00 | Giftzauber | 9 → 10 | 6T 12h | 158k Dunkles Elixier | Fr 07.05. 22:36 |
-| 25 | Fr 07.05. 22:36 | Giftzauber | 10 → 11 | 6T 9h | 160k Dunkles Elixier | Fr 14.05. 08:12 |
+| 1 | So 10.01. 18:27 | Fledermaus-Zauber | 5 → 6 | 5T 14h | 112k Dunkles Elixier | Sa 16.01. 08:51 |
+| 2 | Sa 16.01. 08:51 | Golem | 13 → 14 | 5T 4h | 128k Dunkles Elixier | Do 21.01. 13:39 |
+| 3 | Do 21.01. 13:39 | Schweinereiter | 13 → 14 | 5T 4h | 124k Dunkles Elixier | Di 26.01. 18:27 |
+| 4 | Di 26.01. 18:27 | Bowler | 6 → 7 | 5T 14h | 116k Dunkles Elixier | Mo 01.02. 08:51 |
+| 5 | Mo 01.02. 09:00 | Heilerinnen-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Mo 01.02. 09:00 |
+| 6 | Mo 01.02. 09:00 | Heilungszauber | 12 → 13 📖 mit Buch | 0m | 26,6 Mio Elixier | Mo 01.02. 09:00 |
+| 7 | Mo 01.02. 09:00 | Erdbebenzauber | 5 → 6 | 6T 7h | 99k Dunkles Elixier | So 07.02. 16:12 |
+| 8 | So 07.02. 16:12 | Fledermaus-Zauber | 6 → 7 | 5T 19h | 152k Dunkles Elixier | Sa 13.02. 11:24 |
+| 9 | Sa 13.02. 11:24 | Bowler | 7 → 8 | 6T | 140k Dunkles Elixier | Fr 19.02. 11:24 |
+| 10 | Fr 19.02. 11:24 | Bowler | 8 → 9 | 6T 9h | 164k Dunkles Elixier | Do 25.02. 21:00 |
+| 11 | Mo 01.03. 09:00 | T.I.T.A.N.I.N.-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Mo 01.03. 09:00 |
+| 12 | Mo 01.03. 09:00 | Heroischer Zauber | 1 → 2 📖 mit Buch | 0m | 18,9 Mio Elixier | Mo 01.03. 09:00 |
+| 13 | Mo 01.03. 09:00 | Eisgolem | 6 → 7 | 6T 7h | 117k Dunkles Elixier | So 07.03. 16:12 |
+| 14 | So 07.03. 16:12 | Eisgolem | 7 → 8 | 6T | 136k Dunkles Elixier | Sa 13.03. 16:12 |
+| 15 | Sa 13.03. 16:12 | Erdbebenzauber | 6 → 7 | 6T 19h | 160k Dunkles Elixier | Sa 20.03. 11:24 |
+| 16 | Sa 20.03. 11:24 | Bowler | 9 → 10 | 7T 4h | 196k Dunkles Elixier | Sa 27.03. 16:12 |
+| 17 | Do 01.04. 10:00 | Ballon-Squad | 1 → 2 📖 mit Buch | 0m | 25,6 Mio Elixier | Do 01.04. 10:00 |
+| 18 | Do 01.04. 10:00 | Heroischer Zauber | 2 → 3 📖 mit Buch | 0m | 22,9 Mio Elixier | Do 01.04. 10:00 |
+| 19 | Do 01.04. 10:00 | Giftzauber | 8 → 9 | 6T 7h | 122k Dunkles Elixier | Mi 07.04. 17:12 |
+| 20 | Mi 07.04. 17:12 | Giftzauber | 9 → 10 | 5T 19h | 140k Dunkles Elixier | Di 13.04. 12:24 |
+| 21 | Di 13.04. 12:24 | Giftzauber | 10 → 11 | 6T 9h | 160k Dunkles Elixier | Mo 19.04. 22:00 |
+| 22 | Mo 19.04. 22:00 | Eisgolem | 8 → 9 | 6T 19h | 180k Dunkles Elixier | Mo 26.04. 17:12 |
+| 23 | Sa 01.05. 10:00 | Ballon-Squad | 2 → 3 📖 mit Buch | 0m | 28,8 Mio Elixier | Sa 01.05. 10:00 |
+| 24 | Sa 01.05. 10:00 | Heroischer Zauber | 3 → 4 📖 mit Buch | 0m | 28,8 Mio Elixier | Sa 01.05. 10:00 |
+| 25 | Sa 01.05. 10:00 | Fledermaus-Zauber | 7 → 8 | 8T 7h | 220k Dunkles Elixier | So 09.05. 17:48 |
 | … | | *noch 54 weitere Schritte* | | | | |
 
 ## 📊 Bis alles für Rathaus 19 fertig ist
@@ -87,7 +87,7 @@
 | Warteschlange | Schritte | fertig ungefähr | Kosten |
 |---|---|---|---|
 | Bauarbeiter | 152 | So 25.07. 02:12 | 697 Mio Elixier, 953,8 Mio Gold, 12,4 Mio Dunkles Elixier |
-| Labor | 79 | Sa 01.07. 10:00 | 12,5 Mio Dunkles Elixier, 717,9 Mio Elixier |
+| Labor | 79 | Sa 01.07. 10:00 | 12,5 Mio Dunkles Elixier, 715,8 Mio Elixier |
 | Begleiterhaus | 0 | – | – |
 
 ## 🧱 Mauern
